@@ -1,0 +1,16 @@
+distal hypoperfusion ischemia syndrome (DHIS)  should urgently undergo arteriography to evaluate his native arterial vessels. Suitable lesions may be treated with angioplasty. In case of a large anastomosis and high flow fistula, distal revascularization with interval ligation (DRIL) or banding that may be accomplished by a variety of surgical or endovascular techniques can sometimes salvage the access. If no correctable cause of DHIS is identified, the fistula should be ligated. 
+
+ 
+
+(CDC) recommends that patients with ESRD who have never been vaccinated against pneumococci (or patients for whom the vaccination history is unknown or incomplete) receive one dose of PCV13 followed by one dose of 23-valent pneumococcal polysaccharide vaccine (PPSV23) at least 8 weeks later. A second dose of PPSV23 should be administered 5 years later to complete the sequence. The vaccines should not be delivered simultaneously. If the patient has received PPSV23 first, PCV13 vaccination should be delayed 1 year. Hospitalization for any reason represents an opportunity to initiate or enhance a vaccination program. 
+
+ 
+
+“Type A” (acute hypersensitivity) reactions typically occur within 15 minutes of initiation of dialysis and are associated with severe manifestations consistent with anaphylaxis. These are thought to be related to preformed immunoglobulin E (IgE) antibodies. The classic example is an allergy to ethylene oxide sterilant. 
+
+Anaphylactoid reactions (which are not IgE-mediated and do not require initial sensitization) can also occur early in the dialysis procedure. The prototypical example is exposure to the synthetic dialyzer made of acrylonitrile-sodium methallylsulfonate (AN69) in patients taking ACEI. These membranes are thought to increase the rate of bradykinin production, which is generally well tolerated, except in those taking ACEI, because blockade of ACE prevents metabolism of bradykinin. 
+
+The type A reactions are the most serious and can be life-threatening; thus, immediate cessation of the procedure without returning blood to the patient is recommended. If symptoms persist, management of anaphylaxis with epinephrine, corticosteroids, bronchodilators, and antihistamines would be reasonable.  
+
+“Type B” reactions tend to be less severe and occur later in the dialysis procedure, often after 20–40 minutes of treatment. Complement activation is believed to play a role. Management is supportive and includes oxygen administration. Myocardial ischemia should be considered in the differential diagnosis. Often it is possible to continue the treatment, as symptoms will abate, usually within 1 hour. 
+
