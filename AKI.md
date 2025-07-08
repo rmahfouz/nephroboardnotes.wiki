@@ -7,6 +7,6 @@ The use of sodium nitroprusside is discouraged in the setting of AKI due to the 
 
 
 The creatinine concentration can be corrected for the degree of volume expansion by multiplying by a correction factor that accounts for expansion of total body water: 
-
-
+Correction factor = TBW + ∑ / TBW
 TBW represents total body water, estimated as 0.5 × admission weight, and ∑ represents the cumulative daily fluid balance. 
+
