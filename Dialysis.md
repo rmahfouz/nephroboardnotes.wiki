@@ -14,3 +14,6 @@ The type A reactions are the most serious and can be life-threatening; thus, imm
 
 “Type B” reactions tend to be less severe and occur later in the dialysis procedure, often after 20–40 minutes of treatment. Complement activation is believed to play a role. Management is supportive and includes oxygen administration. Myocardial ischemia should be considered in the differential diagnosis. Often it is possible to continue the treatment, as symptoms will abate, usually within 1 hour. 
 
+ 
+
+LMWH has a longer half-life than UFH and is becoming a preferred agent for circuit anticoagulation in Europe and parts of Asia and Australia. Dosing may vary depending on the agent used. Enoxaparin has a longer half-life than other LMWHs and therefore is not recommended for daily dialysis because of risk of dose accumulation. 
