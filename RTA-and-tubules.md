@@ -6,4 +6,18 @@ A type 1 (distal) RTA would present with hypokalemia and a non-anion gap metabol
 
 young patient with Sjögren syndrome, marked hypokalemia, and a non–anion gap metabolic acidosis, the most likely diagnosis is rhabdomyolysis attributable to hypokalemia induced by her distal (type 1) renal tubular acidosis (RTA). 
 
-Some patients with Sjögren syndrome (up to 25%) have been found to lack the H+ ATPase on the luminal membrane of the α-intercalated cells of the distal nephron. Some patients may also generate antibodies against carbonic anhydrase in these cells, preventing generation of H+ and regeneration of HCO3-. These defects lead to both impaired hydrogen ion secretion and potassium reabsorption. The resulting metabolic acidosis also leads to increased distal tubular sodium delivery, as the decreased filtered load of bicarbonate leads to less sodium-bicarbonate reabsorption in the proximal tubule with increased distal sodium delivery, further enhancing urinary potassium losses. Urine pH is relatively alkaline due to impaired distal H+ secretion. 
+Some patients with Sjögren syndrome (up to 25%) have been found to lack the H+ ATPase on the luminal membrane of the α-intercalated cells of the distal nephron. Some patients may also generate antibodies against carbonic anhydrase in these cells, preventing generation of H+ and regeneration of HCO3-. These defects lead to both impaired hydrogen ion secretion and potassium reabsorption. The resulting metabolic acidosis also leads to increased distal tubular sodium delivery, as the decreased filtered load of bicarbonate leads to less sodium-bicarbonate reabsorption in the proximal tubule with increased distal sodium delivery, further enhancing urinary potassium losses. Urine pH is relatively alkaline due to impaired distal H+ secretion.
+
+The combination of hyperkalemia, hypertension, and mild metabolic acidosis in a young individual is characteristic of pseudohypoaldosteronism type II (Gordon syndrome), which is caused by either a gain of function mutation in WNK1 (with no lysine kinase-1) or a loss of function mutation in WNK4. Both abnormalities result in increased function of the NaCl cotransporter and the epithelial Na channel, as well as profound inhibition of the renal outer medullary potassium channel (ROMK) channels in the cortical collecting duct. The net effect is decreased Na and K excretion. In addition, there is likely a reduction in the luminal electrical gradient secondary to a chloride shunt (increase in paracellular chloride permeability leading to electroneutral sodium chloride reabsorption). Renin and aldosterone are typically suppressed due to volume expansion from the enhanced sodium reabsorption at the distal nephron. Administration of fludrocortisone alone will not substantially increase the rate of potassium excretion given that there is still a marked inhibition of ROMK. However, when combined with sodium bicarbonate administration sufficient to cause bicarbonaturia, there will be an increase in K trapping in the lumen from more proximal sites, thereby resulting in kaliuresis. 
+
+ 
+
+Hyporeninemic hypoaldosteronism is most commonly seen in patients with diabetes and CKD or in patients who have pharmacologic inhibition of the renin-angiotensin-aldosterone axis. 
+
+ 
+
+Autosomal dominant pseudohypoaldosteronism type I results when there is a loss of function mutation in the gene encoding the mineralocorticoid receptor. The defect is limited to the kidney and produces sodium wasting. Patients may present in infancy with hyperkalemia, hypovolemia, and failure to thrive;  
+
+ 
+
+Sickle cell disease can cause hyposthenuria and distal tubule failure include distal renal tubular acidosis and impaired potassium excretion. One consequence of this pathophysiology is proximal tubular hypertrophy, which can result in increased creatinine secretion at the proximal tubule and overestimation of creatinine-based eGFR in SCD. 
