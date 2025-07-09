@@ -13,3 +13,5 @@ Pseudohyperphosphatemia has been described in patients with multiple myeloma and
 
 A point mutation in the gene encoding the α-subunit of the skeletal muscle cell sodium channel leads to hyperkalemic periodic paralysis. The abnormal sodium channel closes slowly and the muscle can become desensitized; this results in paralysis of the muscle and release of potassium. Precipitants may include cold exposure, rest after exercise, fasting, ingestion of even small amounts of potassium, and anesthesia. Potassium levels may be normal or only modestly elevated during attacks. 
 
+Cisplatin has been associated with renal salt wasting, attributed to several mechanisms. Cisplatin concentrates in proximal tubular cells via the organic cation transporter-2, directly damaging proximal tubular cells and preventing sodium reabsorption. Furthermore, cisplatin binds to and inhibits the basolateral Na+-K+-ATPase and may weakly inhibit the distal sodium epithelial channel, further reducing sodium reabsorption. 
+
