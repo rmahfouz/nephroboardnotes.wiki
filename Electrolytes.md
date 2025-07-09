@@ -15,3 +15,5 @@ A point mutation in the gene encoding the α-subunit of the skeletal muscle cell
 
 Cisplatin has been associated with renal salt wasting, attributed to several mechanisms. Cisplatin concentrates in proximal tubular cells via the organic cation transporter-2, directly damaging proximal tubular cells and preventing sodium reabsorption. Furthermore, cisplatin binds to and inhibits the basolateral Na+-K+-ATPase and may weakly inhibit the distal sodium epithelial channel, further reducing sodium reabsorption. 
 
+Osmotic diuresis from non-reabsorbed solute, such as glucose, in the urinary filtrate can cause polyuria and volume depletion. Osmotic diuresis is usually diagnosed when urine osmolality >300 mOsm/kg H2O and total daily urine osmolal excretion >1000 mOsm/day
+
