@@ -21,3 +21,6 @@ Autosomal dominant pseudohypoaldosteronism type I results when there is a loss o
  
 
 Sickle cell disease can cause hyposthenuria and distal tubule failure include distal renal tubular acidosis and impaired potassium excretion. One consequence of this pathophysiology is proximal tubular hypertrophy, which can result in increased creatinine secretion at the proximal tubule and overestimation of creatinine-based eGFR in SCD. 
+
+Ifosfamide may adversely affect kidney function in several ways, including AKI due to acute tubular injury, CKD, and proximal tubulopathy (Fanconi syndrome). Ifosfamide is transported via the apical organic cation transporter OCT-2 from the urinary filtrate into proximal tubule cells. Inside the cell, the drug is metabolized into chloroacetaldehyde, where it can accumulate and disrupt oxidative phosphorylation
+
