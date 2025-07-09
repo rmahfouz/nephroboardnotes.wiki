@@ -10,3 +10,9 @@ The creatinine concentration can be corrected for the degree of volume expansion
 Correction factor = TBW + ∑ / TBW.
 TBW represents total body water, estimated as 0.5 × admission weight, and ∑ represents the cumulative daily fluid balance. 
 
+Patients with acutely or chronically impaired liver function may be unable to metabolize citrate to bicarbonate. As a result, citrate can accumulate in the systemic circulation and chelate free calcium. This problem will lead to a decline in the ionized calcium and an increase in the anion gap. This phenomenon may be recognized by an increased ratio of total to ionized calcium 
+
+ 
+subacute rise in serum creatinine, bland urine sediment, and minimal proteinuria, as well as chronic exposure to fenofibrate, all of which are most consistent with a diagnosis of fenofibrate nephrotoxicity. 
+
+ 
