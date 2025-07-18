@@ -26,6 +26,6 @@ Development of nephrotic-range proteinuria and peripheral edema early after tran
 Infusion of sodium bicarbonate can aid with diagnosis of proximal versus distal RTA. In proximal RTA, infusion of sufficient sodium bicarbonate to raise the serum bicarbonate concentration level to 18–20 mEq/L will result in an increase in urine pH to above 7.5 (as the reabsorptive threshold for bicarbonate is exceeded), whereas urine pH will remain stable in distal RTA. Amphotericin B can cause an acquired distal RTA by increasing membrane permeability in the distal tubule, leading to back-diffusion of secreted H+ ions from the lumen into the distal tubular cell and impairing urinary acidification. Tenofovir and topiramate cause predominantly proximal RTA.
 
 
-
+For pseudohyperkalemia due to thrombocytosis, the diagnosis can be confirmed by checking concurrent serum potassium and plasma or whole blood potassium levels, in which case the serum potassium concentration will often be >0.5 mEq/L higher than the plasma or whole blood potassium.
 
 
