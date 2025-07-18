@@ -17,3 +17,15 @@ Cisplatin has been associated with renal salt wasting, attributed to several mec
 
 Osmotic diuresis from non-reabsorbed solute, such as glucose, in the urinary filtrate can cause polyuria and volume depletion. Osmotic diuresis is usually diagnosed when urine osmolality >300 mOsm/kg H2O and total daily urine osmolal excretion >1000 mOsm/day
 
+The normal pH, normal anion gap, hyperosmolality with osmolal gap, and positive ketones in an intoxicated patient suggests isopropyl alcohol ingestion. Massive ingestion can result in hemorrhagic gastritis from irritation of the gastric epithelium, hypotension, hypothermia, and, rarely, cardiovascular collapse. Patients may present with a “pseudo-AKI” due to acetone interference in the Jaffe reaction, normal BUN. In contrast to other alcohols, alcohol dehydrogenase inhibitors such as fomepizole should be avoided. HD may be considered if the patient has signs of cardiovascular collapse or if the serum isopropyl alcohol level is >500 mg/dL. 
+
+Ethylene glycol is metabolized to glycolic acid and oxalic acid, responsible for calcium oxalate crystalluria. As with methanol, intoxicated patients present with increased osmolal gap and high anion gap metabolic acidosis. Lactic acidosis may be diagnosed erroneously, as ethylene glycol metabolites may react with the assay for lactate (“pseudo-lactic acidosis”).
+
+Development of nephrotic-range proteinuria and peripheral edema early after transplantation without accompanying azotemia, hematuria, or hypertension is most consistent with recurrent (FSGS). 
+
+Infusion of sodium bicarbonate can aid with diagnosis of proximal versus distal RTA. In proximal RTA, infusion of sufficient sodium bicarbonate to raise the serum bicarbonate concentration level to 18–20 mEq/L will result in an increase in urine pH to above 7.5 (as the reabsorptive threshold for bicarbonate is exceeded), whereas urine pH will remain stable in distal RTA. Amphotericin B can cause an acquired distal RTA by increasing membrane permeability in the distal tubule, leading to back-diffusion of secreted H+ ions from the lumen into the distal tubular cell and impairing urinary acidification. Tenofovir and topiramate cause predominantly proximal RTA.
+
+
+
+
+
