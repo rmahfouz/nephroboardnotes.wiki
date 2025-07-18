@@ -3,3 +3,8 @@ There are two forms of HIT. Type 1 HIT is related to non-immune platelet aggrega
 Up to 50% of patients may develop thrombosis within 30 days after diagnosis, so systemic anticoagulation is usually continued for at least 1 month in the absence of a thrombotic event and for ≥3 months if an event has occurred. 
 
 Critically ill patients and those with limb or life-threatening thromboembolism should be treated initially with parenteral agents such as argatroban or bivalirudin. Warfarin and direct oral anticoagulants (DOACs) are options for stable patients. However, warfarin is contraindicated until the platelet count has recovered and requires overlap with a suitable agent to avoid transient thrombophilia. In this patient, who does not require hospitalization for IV therapy, apixaban is a reasonable alternative.  
+
+Dietary sodium reduction is a well-established intervention for BP reduction, including patients with RH. It is currently recommended that dietary sodium intake be reduced to <2.3 g/day. (X mEq/day × 23.1 mg/mEq =) X g/day.
+
+uncontrolled hypertension, “flash” pulmonary edema, and AKI should undergo percutaneous revascularization of the renal artery.
+
