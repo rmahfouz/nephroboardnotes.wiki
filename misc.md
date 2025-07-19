@@ -8,3 +8,4 @@ Dietary sodium reduction is a well-established intervention for BP reduction, in
 
 uncontrolled hypertension, “flash” pulmonary edema, and AKI should undergo percutaneous revascularization of the renal artery.
 
+No additional intervention is required in acute, ischemic stroke (cerebrovascular accident [CVA]) who has systolic BP <220 mm Hg and diastolic BP <120 mm Hg.
