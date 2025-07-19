@@ -15,4 +15,5 @@ Patients with acutely or chronically impaired liver function may be unable to me
  
 subacute rise in serum creatinine, bland urine sediment, and minimal proteinuria, as well as chronic exposure to fenofibrate, all of which are most consistent with a diagnosis of fenofibrate nephrotoxicity. 
 
- 
+The most likely cause of AKI in this patient undergoing a prolonged spinal surgery in the prone position is increased intra-abdominal pressure (IAP), resulting in intra-abdominal hypertension (IAH) or abdominal compartment syndrome. IAH occurs at IAP >12 mm Hg and abdominal compartment syndrome (ACS) at IAP >20 mm Hg and are often unrecognized causes of AKI. risk factors for AKI caused by increased IAP, including obesity, prone-position spinal surgery, and pre-existing hypertension. 
+
