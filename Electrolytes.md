@@ -29,3 +29,7 @@ Infusion of sodium bicarbonate can aid with diagnosis of proximal versus distal 
 For pseudohyperkalemia due to thrombocytosis, the diagnosis can be confirmed by checking concurrent serum potassium and plasma or whole blood potassium levels, in which case the serum potassium concentration will often be >0.5 mEq/L higher than the plasma or whole blood potassium.
 
 
+A urine osmolality <800 mOsm/kg H2O despite hypernatremia confirms diabetes insipidus (DI), and a water deprivation test is not essential. the >50% increase in urine osmolality following desmopressin suggests a central cause of DI.
+
+Osmotic diuresis is a consideration when spot urine osmolality is >300 mOsm/kg H2O and total 24-hour urinary osmole excretion is >1000 mOsm.
+
