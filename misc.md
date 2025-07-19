@@ -9,3 +9,5 @@ Dietary sodium reduction is a well-established intervention for BP reduction, in
 uncontrolled hypertension, “flash” pulmonary edema, and AKI should undergo percutaneous revascularization of the renal artery.
 
 acute CVA for whom tissue plasminogen activator is not given, treatment of hypertension is not recommended unless systolic BP >220 mm Hg or diastolic BP >120, or if the patient has a secondary condition that requires more aggressive antihypertensive treatment (i.e., active coronary artery disease, acute aortic dissection, eclampsia). It is acceptable to resume home antihypertensive medications in patients with BP >140/90 mm Hg who are stable from a neurologic perspective 24–48 hours after stroke onset. Nitroprusside is thought to increase intracranial pressure and affect platelet function and therefore is usually second-line therapy for management of hypertension in ischemic stroke. 
+
+intra-renal arteriovenous (AV) fistula after kidney biopsy, with hematuria, flank pain, and acute anemia, should undergo coil embolization of the AV fistula.
