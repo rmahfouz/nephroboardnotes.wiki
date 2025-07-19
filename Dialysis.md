@@ -19,3 +19,8 @@ The type A reactions are the most serious and can be life-threatening; thus, imm
 LMWH has a longer half-life than UFH and is becoming a preferred agent for circuit anticoagulation in Europe and parts of Asia and Australia. Dosing may vary depending on the agent used. Enoxaparin has a longer half-life than other LMWHs and therefore is not recommended for daily dialysis because of risk of dose accumulation. 
 
 Reducing the dialysate sodium concentration to equal the patient’s serum sodium concentration is the intervention most likely to reduce this patient’s interdialytic weight gain (IDWG).
+
+Sodium modeling is a practice by which the dialysate sodium concentration is increased during treatment, causing water to shift from the intracellular to the extracellular space to mitigate intradialytic hypotension during ultrafiltration
+
+Angiotensin II (AII) levels increase after dialysis and have been associated with increased thirst, and drugs that block the action or formation of AII may be useful in decreasing IDWG. ACEIs have been demonstrated to reduce thirst and IDWG in patients receiving HD, whereas ARBs have not.
+
