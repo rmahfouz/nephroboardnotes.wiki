@@ -17,3 +17,5 @@ The type A reactions are the most serious and can be life-threatening; thus, imm
  
 
 LMWH has a longer half-life than UFH and is becoming a preferred agent for circuit anticoagulation in Europe and parts of Asia and Australia. Dosing may vary depending on the agent used. Enoxaparin has a longer half-life than other LMWHs and therefore is not recommended for daily dialysis because of risk of dose accumulation. 
+
+Reducing the dialysate sodium concentration to equal the patient’s serum sodium concentration is the intervention most likely to reduce this patient’s interdialytic weight gain (IDWG).
