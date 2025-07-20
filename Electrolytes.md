@@ -33,3 +33,6 @@ A urine osmolality <800 mOsm/kg H2O despite hypernatremia confirms diabetes insi
 
 Osmotic diuresis is a consideration when spot urine osmolality is >300 mOsm/kg H2O and total 24-hour urinary osmole excretion is >1000 mOsm.
 
+Primary metabolic alkalosis secondary to aggressive use of diuretics commonly occurs in the treatment of CHF. The mechanism involves inhibition of NaCl absorption proximal to the cortical collecting duct (CCD), leading to enhanced distal delivery of Na+ and water to the H+/K+-secreting segments of the distal nephron. Natriuresis and the resulting volume contraction result in secondary hyperaldosteronism. High luminal Na+ concentrations and luminal flow rates in the cortical collecting duct (CCD), in the presence of high aldosterone levels, enhance H+ and K+ secretion. The net result is a metabolic alkalosis generated in the CCD and maintained by hypochloremia and volume contraction.
+
+Spironolactone is an aldosterone antagonist, which causes a potassium-sparing diuresis and can improve the aldosterone-mediated metabolic alkalosis and hypokalemia while allowing ongoing diuresis. There are also data that spironolactone and eplerenone improve patient outcomes in the treatment of systolic heart failure,
