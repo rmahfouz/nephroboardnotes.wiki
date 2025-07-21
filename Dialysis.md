@@ -24,3 +24,4 @@ Sodium modeling is a practice by which the dialysate sodium concentration is inc
 
 Angiotensin II (AII) levels increase after dialysis and have been associated with increased thirst, and drugs that block the action or formation of AII may be useful in decreasing IDWG. ACEIs have been demonstrated to reduce thirst and IDWG in patients receiving HD, whereas ARBs have not.
 
+the risk of NSF is extremely low in patients receiving group II macrocyclic gadolinium-based contrast agents, such as gadobutrol. Daily HD should not be initiated in patients receiving group II agents but may be considered in patients receiving group I, linear, gadolinium-based contrast agents, including gadodiamide, which confer a higher risk of NSF, or group III agents.
