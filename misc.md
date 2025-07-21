@@ -24,3 +24,5 @@ The next best step in managing a patient with abdominal pain and a kidney cyst l
 Renal cysts: The differential diagnosis includes ADPKD, autosomal dominant tubulointerstitial kidney disease (ADTKD), von Hippel-Lindau syndrome (VHL), and tuberous
 
 ![](https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/bosniak.jpg)
+
+xanthogranulomatous pyelonephritis (XGP) kidney tissue is replaced by rounded, low-density areas that are surrounded by a contrast-enhanced rim, resulting in a multi-loculated appearance. These findings resemble the appearance of the paw print of a bear and are known as “bear paw sign”. En bloc nephrectomy is the best treatment. En bloc nephrectomy is the best treatment.
