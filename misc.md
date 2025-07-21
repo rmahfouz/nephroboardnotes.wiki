@@ -22,3 +22,5 @@ Of the DOACs, dabigatran is the most dependent on renal clearance and would thus
 
 The next best step in managing a patient with abdominal pain and a kidney cyst larger than 3 cm with internal septations is to obtain cross-sectional imaging by CT or MRI.
 Renal cysts: The differential diagnosis includes ADPKD, autosomal dominant tubulointerstitial kidney disease (ADTKD), von Hippel-Lindau syndrome (VHL), and tuberous
+
+![](https://geiselmed.dartmouth.edu/radiology/wp-content/uploads/sites/47/2019/04/bosniak.jpg)
