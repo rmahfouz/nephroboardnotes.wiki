@@ -17,4 +17,4 @@ FEK = [(UK × SCr) × 100%]/[SK × UCr] <9.3% non-renal.
 
 UK/UCr = (X mEq/L)/Y g/L) =  <15 mEq/g non-renal. 
 
-
+Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01).
