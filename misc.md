@@ -27,4 +27,4 @@ Renal cysts: The differential diagnosis includes ADPKD, autosomal dominant tubul
 
 xanthogranulomatous pyelonephritis (XGP) kidney tissue is replaced by rounded, low-density areas that are surrounded by a contrast-enhanced rim, resulting in a multi-loculated appearance. These findings resemble the appearance of the paw print of a bear and are known as “bear paw sign”. En bloc nephrectomy is the best treatment. En bloc nephrectomy is the best treatment.
 
-FHH caused by heterozygous inactivating mutation of the CASR gene.  HyperCas hyperPTH hypoCau. Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01)
+FHH caused by heterozygous inactivating mutation of the CASR gene.  HyperCas hyperPTH hypoCau. Homozygous inactivating mutations of the CASR gene cause severe hyperparathyroidism in the neonate and would present with severe hypercalcemia, very high PTH levels, and life-threatening complications shortly after birth.  
