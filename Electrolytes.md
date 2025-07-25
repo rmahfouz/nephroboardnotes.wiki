@@ -38,3 +38,5 @@ Primary metabolic alkalosis secondary to aggressive use of diuretics commonly oc
 Spironolactone is an aldosterone antagonist, which causes a potassium-sparing diuresis and can improve the aldosterone-mediated metabolic alkalosis and hypokalemia while allowing ongoing diuresis. There are also data that spironolactone and eplerenone improve patient outcomes in the treatment of systolic heart failure.
 
 mild to moderate hypercalcemia and an elevated PTH level most likely has a heterozygous inactivating mutation of the calcium-sensing receptor (CASR) gene, causing familial hypocalciuric hypercalcemia (FHH). Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01).
+
+administration of sodium bicarbonate is indicated to address the metabolic acidosis and is also associated with a dose-dependent reduction in serum potassium concentration by approximately 0.04 mEq/L per 0.1 mEq/kg/day of sodium bicarbonate.
