@@ -24,3 +24,10 @@ Sickle cell disease can cause hyposthenuria and distal tubule failure include di
 
 Ifosfamide may adversely affect kidney function in several ways, including AKI due to acute tubular injury, CKD, and proximal tubulopathy (Fanconi syndrome). Ifosfamide is transported via the apical organic cation transporter OCT-2 from the urinary filtrate into proximal tubule cells. Inside the cell, the drug is metabolized into chloroacetaldehyde, where it can accumulate and disrupt oxidative phosphorylation
 
+LS is an autosomal dominant condition in which the (ENaC) is constitutively active, resulting in hypertension, hypokalemia, and metabolic alkalosis. LS is caused by gain-of-function pathogenic variants in SCNN1A, SCNN1B, or SCCN1G, which result in the α, β, or γ subunits of ENaC, respectively, being unable to interact with Nedd4, which normally leads to removal of ENaC from the luminal membrane.
+
+Glucocorticoid-remediable aldosteronism (GRA) is an autosomal dominant condition caused by the chimeric fusion between the promoter region of the gene encoding 11β-hydroxylase, which responds to adrenocorticotropic hormone (ACTH), and the gene encoding aldosterone synthase. The net effect of this defect is ACTH-dependent activation of aldosterone synthase and hyperaldosteronism, although patients with GRA often have normal potassium levels. 
+
+The syndrome of apparent mineralocorticoid excess is a rare form of juvenile hypertension that exhibits an autosomal recessive inheritance pattern and is caused by a deficiency of 11β-hydroxysteroid dehydrogenase enzyme type 2, which normally detoxifies cortisol to cortisone. The enzyme may also be inhibited by glycyrrhetinic acid, present in black licorice and chewing tobacco. If this enzyme is deficient or inhibited, then cortisol will exert a mineralocorticoid effect on the distal tubule. The family history and normal 24-hour urine free cortisol-to-cortisone ratio makes this diagnosis less likely.
+
+
