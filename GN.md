@@ -26,5 +26,5 @@ In a study of 144 patients with either class III or IV lupus nephritis, particip
 Accepted immunosuppressive regimens for treating MN include rituximab, cyclophosphamide or chlorambucil plus glucocorticoids, and calcineurin inhibitors.  one recent trial showing better outcomes with cyclophosphamide and corticosteroids compared with rituximab and tacrolimus. However, monotherapy with a corticosteroid would not be an effective induction regimen. Treatment with rituximab confers a longer duration of remission and lower rates of relapse than treatment with calcineurin inhibitors, which are usually reserved for second-line or rescue therapy.
 Up to 40% of patients with MN will have spontaneous remission, those who have neither severe nephrotic syndrome nor high-risk features for disease progression at diagnosis can be managed expectantly with supportive measures alone for 3–6 months, while the need for initiating immunosuppression is regularly monitored. In this high-risk patient who has severe hypoalbuminemia, reduced kidney function, heavy albuminuria (estimated >8 g/d), and a high anti-PLA2R titer, delaying immunosuppressive treatment would not be advisable.
 
-
+In PSGN, Kidney biopsy shows endocapillary hypercellularity, C3 and/or IgG staining, and subepithelial electron-dense deposits classically described as “humps.”
 
