@@ -30,3 +30,7 @@ xanthogranulomatous pyelonephritis (XGP) kidney tissue is replaced by rounded, l
 FHH caused by heterozygous inactivating mutation of the CASR gene.  HyperCas hyperPTH hypoCau. Homozygous inactivating mutations of the CASR gene cause severe hyperparathyroidism in the neonate and would present with severe hypercalcemia, very high PTH levels, and life-threatening complications shortly after birth.  
 
 Spironolactone, a steroidal MRA (sMRA), is recommended as fourth-line therapy in patients with resistant hypertension. sMRAs have not been studied in large-scale clinical trials for improving CKD or cardiovascular outcomes and thus are only recommended in patients with heart failure, hyperaldosteronism, or resistant hypertension.
+
+Elevated anion gap, an elevated osmolal gap, and fluorescent urine under a Wood’s lamp, all of which strongly suggest ethylene glycol ingestion. 
+HD is effective in removing ethylene glycol and its toxic metabolites and is recommended in the setting of severe metabolic acidosis (pH <7.25), AKI, ethylene glycol level >50 mg/dL, or glycolate level >10 mg/dL. HD is generally continued until the ethylene glycol level is <20 mg/dL. Even in patients who require HD, fomepizole should be given first to prevent further damage while preparing for dialysis initiation.
+Gastric lavage and activated charcoal are unlikely to be effective unless given in the first 30–60 minutes after ingestion. 
