@@ -34,3 +34,5 @@ Spironolactone, a steroidal MRA (sMRA), is recommended as fourth-line therapy in
 Elevated anion gap, an elevated osmolal gap, and fluorescent urine under a Wood’s lamp, all of which strongly suggest ethylene glycol ingestion. 
 HD is effective in removing ethylene glycol and its toxic metabolites and is recommended in the setting of severe metabolic acidosis (pH <7.25), AKI, ethylene glycol level >50 mg/dL, or glycolate level >10 mg/dL. HD is generally continued until the ethylene glycol level is <20 mg/dL. Even in patients who require HD, fomepizole should be given first to prevent further damage while preparing for dialysis initiation.
 Gastric lavage and activated charcoal are unlikely to be effective unless given in the first 30–60 minutes after ingestion. 
+
+Furosemide is a threshold drug, meaning that once a threshold dose of the drug is shown to be efficacious, additional increases will not confer much additional benefit. Thus, for a euvolemic patient, increasing the furosemide dose would not be the next best step in management. Additionally, chlorthalidone offers more potential benefit for decreasing proteinuria.  
