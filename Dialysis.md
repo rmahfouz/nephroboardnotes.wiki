@@ -35,3 +35,6 @@ UF insufficiency (formerly called “UF failure”) is defined as a net UF of <4
 
 History of complex abdominal surgery is a risk factor for peritoneal scarring and adhesions but is not a contraindication for PD catheter insertion. Patients with complex abdominal surgery benefit from surgical referral due to the high risk of catheter malfunction associated with adhesions.
  The presence of abdominal hernias is not a contraindication. However, if a hernia is present, it must be repaired at the time of surgical PD catheter insertion. KDOQI guidelines recommend at least 4 months wait time between endovascular graft placement and PD to allow epithelialization of the graft. 
+
+A rapidly enlarging AV fistula with thin or shiny depigmented skin, ulcerations or scabbing, and prolonged bleeding from puncture sites is concerning for an expanding pseudoaneurysm/aneurysm that requires immediate surgical attention. KDOQI guidelines state that surgical repair is preferred for definitive management in patients with symptomatic, large, or rapidly expanding AV access aneurysm/pseudoaneurysm.
+
