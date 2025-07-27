@@ -38,3 +38,5 @@ History of complex abdominal surgery is a risk factor for peritoneal scarring an
 
 A rapidly enlarging AV fistula with thin or shiny depigmented skin, ulcerations or scabbing, and prolonged bleeding from puncture sites is concerning for an expanding pseudoaneurysm/aneurysm that requires immediate surgical attention. KDOQI guidelines state that surgical repair is preferred for definitive management in patients with symptomatic, large, or rapidly expanding AV access aneurysm/pseudoaneurysm.
 
+Placement of a central venous catheter is considered “reasonable” by KDOQI guidelines in patients who are anticipated to receive a kidney transplant within 90 days of initiating HD. KDOQI guidelines “considers it reasonable” to refer patients for dialysis access assessment and creation for patients with progressive decline in kidney function once the eGFR is 15–20 mL/min per 1.73 m2. 
+
