@@ -28,3 +28,5 @@ Up to 40% of patients with MN will have spontaneous remission, those who have ne
 
 In PSGN, Kidney biopsy shows endocapillary hypercellularity, C3 and/or IgG staining, and subepithelial electron-dense deposits classically described as “humps.”
 
+Mesangial hypercellularity and increased mesangial matrix are characteristic of IgA nephropathy. The low C3 value and evidence of a recent streptococcal infection make IgA nephropathy less likely than PSGN. Although infection with Staphylococcus species may produce a pattern of injury similar to IgA nephropathy, this condition frequently coexists with the infection (peri-infectious) in comparison to PSGN, which is typically post-infectious.
+
