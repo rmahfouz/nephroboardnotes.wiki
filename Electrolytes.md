@@ -40,3 +40,7 @@ Spironolactone is an aldosterone antagonist, which causes a potassium-sparing di
 mild to moderate hypercalcemia and an elevated PTH level most likely has a heterozygous inactivating mutation of the calcium-sensing receptor (CASR) gene, causing familial hypocalciuric hypercalcemia (FHH). Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01).
 
 administration of sodium bicarbonate is indicated to address the metabolic acidosis and is also associated with a dose-dependent reduction in serum potassium concentration by approximately 0.04 mEq/L per 0.1 mEq/kg/day of sodium bicarbonate.
+
+
+Daily solute excretion = urine volume × (2 × (urine [Na+] mEq/L + urine [K+] mEq/L) + (urine urea nitrogen mg/dL ÷ 2.8).
+However, an easier way to approximate the daily solute excretion is to multiply the urine volume by the urine osmolality. Typical solute intake is roughly 600–900 mOsm/day.
