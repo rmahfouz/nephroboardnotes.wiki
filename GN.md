@@ -35,3 +35,6 @@ The etiology of diuretic resistance in nephrotic syndrome is likely multifactori
 Mutations in the gene for α-galactosidase cause Fabry disease, a lysosomal storage disorder. Patients with Fabry disease typically display a variety of systemic manifestations, including neuropathy, skin telangiectasias, and corneal opacities. 
 
 Fibrocystin gene mutations cause autosomal recessive polycystic kidney disease, a disorder that would typically present in a young adult patient with symptoms and signs related to hepatic fibrosis and progressive CKD; nephrotic syndrome would be atypical.
+
+Bortezomib is a proteasome inhibitor used in the treatment of multiple myeloma. Cases of thrombotic microangiopathy (TMA) have been associated with proteasome inhibitors.
+
