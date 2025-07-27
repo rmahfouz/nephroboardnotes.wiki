@@ -4,3 +4,4 @@ The revised Ravine criteria (also called the Pei-Ravine criteria) for ADPKD uses
 
 HALT-PKD trial, lisinopril to lower BP to <110/75 mm Hg improved several surrogate outcomes.
 
+KDIGO guidelines recommend bicarbonate supplementation in patients with a serum total CO2 <22 mEq/L. Supplementation can be done in the form of sodium bicarbonate or sodium citrate, with dosing of 0.5–1 mEq/kg/day. Although studies have shown that the addition of base-containing foods such as fruits and vegetables can ameliorate metabolic acidosis in patients with CKD, KDIGO guidelines advise caution in using this approach in patients with hyperkalemia.
