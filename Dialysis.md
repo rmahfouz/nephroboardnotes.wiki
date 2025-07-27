@@ -31,3 +31,7 @@ Aluminum toxicity can cause osteomalacia and encephalopathy. The accumulation of
 Type A dialyzer reactions are IgE-mediated and typically occur within 5–20 minutes of HD initiation. Type A reactions present clinically with pruritis, urticaria, bronchospasm, and in severe cases, anaphylaxis. Type B reactions are complement-mediated and occur later, usually 15–30 minutes after dialysis initiation. Type B reactions may present with chest and back pain but are less severe than type A reactions. Neither type A nor type B reactions are associated with hemolysis. 
 
 UF insufficiency (formerly called “UF failure”) is defined as a net UF of <400 mL after a 4-hour dwell with 4.25% dextrose dialysate. This test is known as the “modified PET” and provides more accurate data on ultrafiltration adequacy than the standard PET (peritoneal equilibration test), which uses 2.5% dextrose dialysate.
+
+
+History of complex abdominal surgery is a risk factor for peritoneal scarring and adhesions but is not a contraindication for PD catheter insertion. Patients with complex abdominal surgery benefit from surgical referral due to the high risk of catheter malfunction associated with adhesions.
+ The presence of abdominal hernias is not a contraindication. However, if a hernia is present, it must be repaired at the time of surgical PD catheter insertion. KDOQI guidelines recommend at least 4 months wait time between endovascular graft placement and PD to allow epithelialization of the graft. 
