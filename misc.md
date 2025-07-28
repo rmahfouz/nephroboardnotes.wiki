@@ -39,3 +39,6 @@ Furosemide is a threshold drug, meaning that once a threshold dose of the drug i
 
 
 Low IVC or collapsible + elevation of RAP (elevated JVP like >5 cm) + Ascites = IAH (when pressure is >12).
+
+β-Blockers, such as metoprolol, directly suppress the release of renin from the juxtaglomerular apparatus.
+
