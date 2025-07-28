@@ -38,3 +38,4 @@ Fibrocystin gene mutations cause autosomal recessive polycystic kidney disease, 
 
 Bortezomib is a proteasome inhibitor used in the treatment of multiple myeloma. Cases of thrombotic microangiopathy (TMA) have been associated with proteasome inhibitors.
 
+APO-L1 Pathology shows lesions in the spectrum of focal segmental glomerulosclerosis and solidified (global) glomerulosclerosis with thyroidization-type tubular atrophy sometimes with pronounced vascular and interstitial changes. 
