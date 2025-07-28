@@ -36,3 +36,6 @@ HD is effective in removing ethylene glycol and its toxic metabolites and is rec
 Gastric lavage and activated charcoal are unlikely to be effective unless given in the first 30–60 minutes after ingestion. 
 
 Furosemide is a threshold drug, meaning that once a threshold dose of the drug is shown to be efficacious, additional increases will not confer much additional benefit. Thus, for a euvolemic patient, increasing the furosemide dose would not be the next best step in management. Additionally, chlorthalidone offers more potential benefit for decreasing proteinuria.  
+
+
+Low IVC or collapsible + elevation of RAP + Ascites = IAH (when pressure is >12).
