@@ -40,3 +40,4 @@ A rapidly enlarging AV fistula with thin or shiny depigmented skin, ulcerations 
 
 Placement of a central venous catheter is considered “reasonable” by KDOQI guidelines in patients who are anticipated to receive a kidney transplant within 90 days of initiating HD. KDOQI guidelines “considers it reasonable” to refer patients for dialysis access assessment and creation for patients with progressive decline in kidney function once the eGFR is 15–20 mL/min per 1.73 m2. 
 
+Urea concentration in each of the three samples is measured. The percent recirculation can then be calculated using the following formula: % recirculation = ([S – A] ÷ [S – V]) × 100%
