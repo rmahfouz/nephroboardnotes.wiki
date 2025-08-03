@@ -42,3 +42,7 @@ Low IVC or collapsible + elevation of RAP (elevated JVP like >5 cm) + Ascites = 
 
 β-Blockers, such as metoprolol, directly suppress the release of renin from the juxtaglomerular apparatus.
 
+patient with evidence of protein energy wasting (PEW) should be counseled to increase her protein intake to 0.8 g/kg/day, or approximately 50 g/day.
+
+Because MTX is more soluble in basic urine, isotonic sodium bicarbonate should be administered to achieve a urine pH of at least 7.0 prior to initiation of therapy and maintained throughout therapy. Glucarpidase is a recombinant carboxypeptidase enzyme, which can metabolize antifolates such as methrotrexate to inactive metabolites. It can be used to treat MTX toxicity, but it is not indicated for prophylactic use, as it would interfere with MTX therapy.
+
