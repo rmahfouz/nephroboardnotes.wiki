@@ -11,3 +11,6 @@ post-transplant erythrocytosis (PTE) is defined as a hemoglobin >17 g/dL or a he
 Glucocorticoids and thymoglobulin are recommended in the treatment of Banff II and III lesions.
 
 the risk of BK nephropathy is highest in the first 2–6 months after transplant. The urinalysis in BK virus nephropathy is variable and may show pyuria, hematuria, or no abnormal findings. Urine cytology may reveal BK-infected cells, called decoy cells due to their resemblance to renal carcinoma cells. Kidney biopsy with specific immunostaining using an antibody against the related SV40 virus is confirmatory. 
+
+Sirolimus, an inhibitor of the mammalian target of rapamycin (mTORi), is an effective immunosuppressant agent used in kidney transplantation. It has several important side effects, including the potential to impair spermatogenesis, leading to a reduction in total sperm count and decreased pregnancy rates. Conversely, tacrolimus does not appear to significantly impact spermatogenesis.
+
