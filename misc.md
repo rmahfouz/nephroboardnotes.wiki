@@ -46,3 +46,4 @@ patient with evidence of protein energy wasting (PEW) should be counseled to inc
 
 Because MTX is more soluble in basic urine, isotonic sodium bicarbonate should be administered to achieve a urine pH of at least 7.0 prior to initiation of therapy and maintained throughout therapy. Glucarpidase is a recombinant carboxypeptidase enzyme, which can metabolize antifolates such as methrotrexate to inactive metabolites. It can be used to treat MTX toxicity, but it is not indicated for prophylactic use, as it would interfere with MTX therapy.
 
+
