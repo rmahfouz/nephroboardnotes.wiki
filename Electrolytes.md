@@ -45,4 +45,9 @@ administration of sodium bicarbonate is indicated to address the metabolic acido
 Daily solute excretion = urine volume × (2 × (urine [Na+] mEq/L + urine [K+] mEq/L) + (urine urea nitrogen mg/dL ÷ 2.8).
 However, an easier way to approximate the daily solute excretion is to multiply the urine volume by the urine osmolality. Typical solute intake is roughly 600–900 mOsm/day.
 
- In milk-alkali syndrome, renal calcium absorption is increased, with relative hypocalciuria (usually <100 mg/day). Phosphorus levels are often low due to the phosphate-binding properties of calcium carbonate. Thiazide diuretic, NSAID, and ACEI use are associated with milk-alkali syndrome. 
+In milk-alkali syndrome, renal calcium absorption is increased, with relative hypocalciuria (usually <100 mg/day). Phosphorus levels are often low due to the phosphate-binding properties of calcium carbonate. Thiazide diuretic, NSAID, and ACEI use are associated with milk-alkali syndrome. 
+
+Patiromer is a nonabsorbable organic polymer that contains a calcium-sorbitol counter-ion and binds enteric potassium, resulting in potassium removal. It also binds magnesium in the colon and has been reported to cause hypomagnesemia.
+Calcium IV should be given immediately to reverse the neuromuscular and cardiac toxicity of hypermagnesemia while awaiting HD initiation. 
+
+
