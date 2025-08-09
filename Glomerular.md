@@ -46,3 +46,5 @@ Therapy with tumor necrosis factor (TNF)-α inhibitors such infliximab, etanerce
 
 NSAIDs have been associated with acute interstitial nephritis and membranous nephropathy.
 The glomerulopathy most often associated with rheumatoid arthritis is also membranous nephropathy.
+
+KDIGO guidelines recommend treating patients with crescentic IgAN with glucocorticoids and cyclophosphamide.
