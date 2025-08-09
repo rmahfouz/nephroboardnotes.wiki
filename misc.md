@@ -48,3 +48,6 @@ Because MTX is more soluble in basic urine, isotonic sodium bicarbonate should b
 
 
 The definition of preeclampsia, is an elevation of BP (systolic BP ≥140 mm Hg or diastolic BP ≥90 mm Hg on 2 measurements at bed rest, 4 hours apart) in a patient with previously normal BP after 20 weeks of gestation, plus proteinuria or any features of severe preeclampsia. Features of severe preeclampsia include stage 2 hypertension (systolic BP ≥160 mm Hg or diastolic BP ≥100 mm Hg on 2 measurements at bed rest, 4 hours apart), thrombocytopenia, abnormal liver function tests, AKI, pulmonary edema, or new-onset cerebral or visual disturbances. 
+
+Current recommendations from ACOG suggest treatment for chronic hypertension if the systolic BP is ≥160 mm Hg or the diastolic BP is ≥110 mm Hg.
+
