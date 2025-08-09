@@ -20,3 +20,6 @@ UK/UCr = (X mEq/L)/Y g/L) =  <15 mEq/g non-renal.
 Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01).
 
 (AG)corrected = (AG)uncorrected + 2.5 × (4.4 – [albumin]). 
+
+Daily creatinine excretion for women and the elderly (due to decreased muscle mass) is expected to be 15–20 mg/kg/day.
+
