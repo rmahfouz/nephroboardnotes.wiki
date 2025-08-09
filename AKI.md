@@ -17,3 +17,7 @@ subacute rise in serum creatinine, bland urine sediment, and minimal proteinuria
 
 The most likely cause of AKI in this patient undergoing a prolonged spinal surgery in the prone position is increased intra-abdominal pressure (IAP), resulting in intra-abdominal hypertension (IAH) or abdominal compartment syndrome. IAH occurs at IAP >12 mm Hg and abdominal compartment syndrome (ACS) at IAP >20 mm Hg and are often unrecognized causes of AKI. risk factors for AKI caused by increased IAP, including obesity, prone-position spinal surgery, and pre-existing hypertension. 
 
+In aHUS, because some of these cases relate to an acquired antibody to factor H (or other components), plasma exchange may be beneficial. Cases that do not respond to plasma exchange, or those due to a hereditary defect, can be treated with eculizumab.
+
+The presentation of thrombotic thrombocytopenia purpura (TTP) can overlap with that of HUS but typically has more prominent neurologic involvement and often lower platelet counts. TTP is caused by an inherited or acquired deficiency of ADAMTS-13. A plasma ADAMTS-13 activity >10% effectively excludes this diagnosis.
+
