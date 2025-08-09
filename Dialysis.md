@@ -44,3 +44,8 @@ Urea concentration in each of the three samples is measured. The percent recircu
 
 
 Air embolisms during HD can cause chest pain and shortness of breath but are seen almost exclusively in patients with central venous catheters.
+
+The distal revascularization with interval ligation (DRIL) procedure is used for the treatment of vascular access steal syndrome.
+
+Although higher dialysate sodium concentrations can ameliorate cramping and hypotension during HD, patients who receive dialysis with higher sodium baths have less plasma volume removal than those dialyzed with lower sodium baths, even when ultrafiltration volumes are matched. In addition, patients with higher dialysate sodium concentrations have more thirst, attributed to cellular dehydration of central thirst sensors (as in hypernatremia) and subsequently more interdialytic fluid intake. a modest reduction in dialysate sodium has been associated with decreased pre- and post-dialysis BP, as well as decreased ultrafiltration requirements and fewer episodes of symptomatic intradialytic hypotension. 
+
