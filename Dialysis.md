@@ -49,4 +49,7 @@ The distal revascularization with interval ligation (DRIL) procedure is used for
 
 Although higher dialysate sodium concentrations can ameliorate cramping and hypotension during HD, patients who receive dialysis with higher sodium baths have less plasma volume removal than those dialyzed with lower sodium baths, even when ultrafiltration volumes are matched. In addition, patients with higher dialysate sodium concentrations have more thirst, attributed to cellular dehydration of central thirst sensors (as in hypernatremia) and subsequently more interdialytic fluid intake. a modest reduction in dialysate sodium has been associated with decreased pre- and post-dialysis BP, as well as decreased ultrafiltration requirements and fewer episodes of symptomatic intradialytic hypotension. 
 
- If the dialysate contains icodextrin instead of dextrose, the addition of iodine to the pleural fluid sample with a subsequent blue-black reaction (confirming the presence of the starch icodextrin from the peritoneal fluid) would be diagnostic.
+If the dialysate contains icodextrin instead of dextrose, the addition of iodine to the pleural fluid sample with a subsequent blue-black reaction (confirming the presence of the starch icodextrin from the peritoneal fluid) would be diagnostic.
+
+Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea nitrogen + non-urea nitrogen) = 6.25 × (X g + [30 mg/kg × Wt kg]). Some guidelines suggest a range of 0.8‒1.0 g/kg/day in patients with CKD. 
+
