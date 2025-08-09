@@ -8,3 +8,6 @@ KDIGO guidelines recommend bicarbonate supplementation in patients with a serum 
 
 statin or statin plus ezetimibe to any patient ≥50 years old with CKD stage G3‒G5 (not receiving dialysis)
 Patients without evidence of cardiovascular disease who are 40–75 years old and have ≥7.5% risk of heart attack or stroke within 10 years should be treated with a statin regardless of lipid levels.
+
+Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea nitrogen + non-urea nitrogen) = 6.25 × (X g + [30 mg/kg × Wt kg]). 
+Some guidelines suggest a range of protein 0.8‒1.0 g/kg/day in patients with CKD. 
