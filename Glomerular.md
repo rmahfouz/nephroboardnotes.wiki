@@ -41,3 +41,8 @@ Bortezomib is a proteasome inhibitor used in the treatment of multiple myeloma. 
 APO-L1 Pathology shows lesions in the spectrum of focal segmental glomerulosclerosis and solidified (global) glomerulosclerosis with thyroidization-type tubular atrophy sometimes with pronounced vascular and interstitial changes. 
 
 Nephrotic syndrome is a rare complication of SCT that typically presents more than 6 months after SCT. This is thought to occur as a result of tapering immunosuppression for GVHD, leading to immune cell dysregulation.
+
+Therapy with tumor necrosis factor (TNF)-α inhibitors such infliximab, etanercept, and adalimumab have been shown to result in a drug-induced lupus syndrome. Skin involvement is predominant in these patients (malar rash and photosensitivity) with findings of positive ANA, anti–double-stranded DNA antibodies, and hypocomplementemia. Lupus symptoms can develop on average about 6 months after the drug is initiated.
+
+NSAIDs have been associated with acute interstitial nephritis and membranous nephropathy.
+The glomerulopathy most often associated with rheumatoid arthritis is also membranous nephropathy.
