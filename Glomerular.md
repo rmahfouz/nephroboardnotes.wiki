@@ -48,3 +48,6 @@ NSAIDs have been associated with acute interstitial nephritis and membranous nep
 The glomerulopathy most often associated with rheumatoid arthritis is also membranous nephropathy.
 
 KDIGO guidelines recommend treating patients with crescentic IgAN with glucocorticoids and cyclophosphamide.
+
+Identifying a monoclonal gammopathy in a patient with newly diagnosed C3G is important, as emerging evidence suggests that treating the underlying gammopathy improves kidney outcomes. It is also important to note that failure to unmask monoclonal immune deposits after pronase digestion does not exclude monoclonal gammopathy-associated C3G. Thus, older patients with biopsy findings consistent with a C3 glomerulopathy should be evaluated for monoclonal gammopathy.
+
