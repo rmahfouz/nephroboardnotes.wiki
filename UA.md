@@ -13,4 +13,4 @@ Sulfa crystals can take different forms, including needle-shaped crystals or cry
 ![Here](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b1q34.png)
 
 Acyclovir can also cause crystal-induced AKI, but acyclovir crystals are needle-shaped. The solubility of acyclovir is not pH-dependent, and initial therapy for acyclovir crystal-induced AKI is isotonic IV fluids.
-![Here](https://www.nejm.org/cms/10.1056/NEJMicm066726/asset/6b81f5a8-ffef-4652-84f5-700ff6acfcba/assets/images/large/nejmicm066726_f1.jpg)
+![Here](https://www.renalfellow.org/wp-content/uploads/2020/05/Fig4-1-840x376.png)
