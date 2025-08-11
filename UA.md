@@ -8,5 +8,5 @@ Atlhough sodium bicarbonate may also be used as a urine alkalinizing agent, the 
 
 The development of bilateral stones and a staghorn calculus in the second decade of life with a positive family history should prompt an evaluation for cystinuria. Although the other amino acids are relatively soluble, cystine is not at physiologic urine pH.
 
-[![alt](url)](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b1q34.png)
-Sulfa crystals can take different forms, including needle-shaped crystals or crystals resembling a “shock of wheat,”
+
+Sulfa crystals can take different forms, including needle-shaped crystals or crystals resembling a “shock of wheat,” ![Here](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b1q34.png)
