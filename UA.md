@@ -11,3 +11,6 @@ The development of bilateral stones and a staghorn calculus in the second decade
 
 Sulfa crystals can take different forms, including needle-shaped crystals or crystals resembling a “shock of wheat,” Sulfadiazine has a particularly low solubility in **acidic ** urine. Patients with volume depletion are particularly at risk. Treatment involves sodium bicarbonate infusion to increase urine flow rate and to alkalinize the urine to achieve urine pH ≥7.5. If AKI does not resolve with urinary alkalinization and IV fluids, then the drug should be discontinued.
 ![Here](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b1q34.png)
+
+Acyclovir can also cause crystal-induced AKI, but acyclovir crystals are needle-shaped. The solubility of acyclovir is not pH-dependent, and initial therapy for acyclovir crystal-induced AKI is isotonic IV fluids.
+![Here](https://www.nejm.org/cms/10.1056/NEJMicm066726/asset/6b81f5a8-ffef-4652-84f5-700ff6acfcba/assets/images/large/nejmicm066726_f1.jpg)
