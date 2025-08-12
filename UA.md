@@ -16,4 +16,5 @@ Acyclovir can also cause crystal-induced AKI, but acyclovir crystals are needle-
 ![Here](https://www.renalfellow.org/wp-content/uploads/2020/05/Fig4-1-840x376.png)
 
 ![ok](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b2q7.png)
+
 showing renal tubular epithelial (RTE) cells (arrows in image), RTE casts (arrowhead in image)
