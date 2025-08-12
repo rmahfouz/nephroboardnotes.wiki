@@ -16,6 +16,7 @@ A cut-off value for FEK 9.3% was found to be 81% sensitive and 86% specific.
 FEK = [(UK × SCr) × 100%]/[SK × UCr] <9.3% non-renal. 
 
 UK/UCr = (X mEq/L)/Y g/L) =  <15 mEq/g non-renal. 
+A spot urine K <20–25 mEq/L or a 24-hour K excretion of <25mEq/L also suggests K conservation in response to hypokalemia.
 
 Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<0.01).
 
