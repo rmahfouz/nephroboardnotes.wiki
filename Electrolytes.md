@@ -50,4 +50,4 @@ In milk-alkali syndrome, renal calcium absorption is increased, with relative hy
 Patiromer is a nonabsorbable organic polymer that contains a calcium-sorbitol counter-ion and binds enteric potassium, resulting in potassium removal. It also binds magnesium in the colon and has been reported to cause hypomagnesemia.
 Calcium IV should be given immediately to reverse the neuromuscular and cardiac toxicity of hypermagnesemia while awaiting HD initiation. 
 
-
+Both SIADH and CSW are associated with hypo-osmolar hyponatremia, manifested by excretion of an inappropriately concentrated urine with respect to plasma osmolality. Hyperosmolal urine, hypouricemia, and high (>10%) fractional excretion of urate (FE uric acid) are features common to both disorders. Both syndromes are characterized by elevated levels of antidiuretic hormone. Volume status can be the most important means of distinguishing these disorders, as patients with SIADH are, by definition, clinically euvolemic, whereas those with CSW appear to be hypovolemic.
