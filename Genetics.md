@@ -6,5 +6,6 @@ Cystine crystals deposit in the cornea and conjunctiva of patients with cystinos
 
 Angiokeratomas are a common dermatological manifestation of Fabry disease, seen in 36%–66% of patients, and occur in the groin, hip, and periumbilical regions. Anhidrosis or hypohidrosis, lack of or decreased sweating, is found in 28%–53%. Corneal opacities can be seen in almost all affected male patients. Although Fabry disease is associated with early onset CKD, nephrolithiasis is typically not present. 
 
-Renal manifestations of Wilson disease include proximal and distal renal tubular acidosis (RTA). Distal RTA may lead to nephrocalcinosis and nephrolithiasis caused by hypercalciuria, hypocitraturia, and persistently high urine pH, favoring precipitation of calcium phosphate stones. 
-
+Renal manifestations of Wilson disease include proximal and distal renal tubular acidosis (RTA). Distal RTA may lead to nephrocalcinosis and nephrolithiasis caused by hypercalciuria, hypocitraturia, and persistently high urine pH, favoring precipitation of calcium phosphate stones.
+ 
+In patients with a positive family history of ADPKD, the presence of a total of ≥3 kidney cysts at age 15–39 years and ≥2 cysts in each kidney at age 40–59 years is sufficient to diagnose ADPKD.
