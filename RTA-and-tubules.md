@@ -40,3 +40,7 @@ GRA is caused by an unequal crossing over between the gene encoding 11β-hydroxy
 11β-hydroxylase deficiency may be primary or acquired. Patients with this disorder are unable to convert 11-deoxycorticosterone (DOC) and 11-dexoxycortisol to corticosterone and cortisol. The accumulation of DOC, which is a mineralocorticoid, leads to symptoms of hyperaldosteronism. In this condition, again, both renin and aldosterone are suppressed.  
 
 Toluene intoxication typically causes hyperchloremic metabolic acidosis associated with hypokalemia and would be suspected in a patient with a history of glue or solvent inhalation.
+
+Drug-induced proximal RTA is encountered with carbonic anhydrase (CA) inhibitors such as acetazolamide, which inhibits the luminal, membrane-anchored isoform CA-IV, as well as the antiseizure/migraine prophylaxis drug topiramate, which inhibits the cytosolic isoform CA-II. As CA-II is also present in the distal tubule, topiramate has been reported to cause both proximal and distal RTA. 
+
+Tenofovir disoproxil fumarate (TDF) cause proximal RTA. Concomitant use of ritonavir, has been shown to cause decreased tubular secretion of tenofovir.
