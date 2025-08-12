@@ -53,3 +53,4 @@ If the dialysate contains icodextrin instead of dextrose, the addition of iodine
 
 Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea nitrogen + non-urea nitrogen) = 6.25 × (X g + [30 mg/kg × Wt kg]). Some guidelines suggest a range of 0.8‒1.0 g/kg/day in patients with CKD. 
 
+In hemodynamically stable patients with coagulase-negative Staphylococcus who are afebrile after 48 hours, catheter exchange over a guidewire is an appropriate strategy to achieve source control. Immediate removal of the catheter is indicated if a patient has severe sepsis, suspected metastatic seeding (i.e., endocarditis), or purulence from the exit site. Catheter removal is also indicated in patients with Staphylococcus aureus, Candida, or Pseudomonas bloodstream infection.
