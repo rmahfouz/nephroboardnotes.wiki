@@ -56,3 +56,5 @@ Although the renal prognosis for anti-GBM disease is frequently grim, in patient
 Risk factors for SLE flare during pregnancy include active disease within 6 months of conception, history of multiple flares, and abrupt withdrawal of hydroxychloroquine. Maternal complications from SLE include hypertensive disorders (including preeclampsia) and progressive worsening of kidney function. Fetal complications include preterm birth, intrauterine growth retardation, and fetal death. 
 
 Doxorubicin nephrotoxicity is rare, usually manifesting as minimal change disease or collapsing focal segmental glomerulosclerosis.
+
+Anticoagulant-related nephropathy (ARN)is diagnosed in patients receiving therapeutic anticoagulation, leading to glomerular hemorrhage and obstruction of renal tubules by RBCs, and is most often seen in the setting of supratherapeutic INR. The most appropriate next step in management would be to change this patient to a direct-acting oral anticoagulant such as rivaroxaban.
