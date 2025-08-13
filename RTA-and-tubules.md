@@ -44,3 +44,7 @@ Toluene intoxication typically causes hyperchloremic metabolic acidosis associat
 Drug-induced proximal RTA is encountered with carbonic anhydrase (CA) inhibitors such as acetazolamide, which inhibits the luminal, membrane-anchored isoform CA-IV, as well as the antiseizure/migraine prophylaxis drug topiramate, which inhibits the cytosolic isoform CA-II. As CA-II is also present in the distal tubule, topiramate has been reported to cause both proximal and distal RTA. 
 
 Tenofovir disoproxil fumarate (TDF) cause proximal RTA. Concomitant use of ritonavir, has been shown to cause decreased tubular secretion of tenofovir.
+
+Polyuria is generally defined as urine output greater than 3–3.5 L/d. Optimally, the diagnosis of polyuria requires discontinuing IV fluids and then measuring the urine osmolality (Uosm). Uosm <150 mOsm/kg H2O indicates a water diuresis, whereas Uosm >300 mOsm/kg H2O indicates a solute diuresis in a patient with polyuria. Values of 150‒300 mOsm/kg H2O suggest a mixed diuresis.
+
+Urine osmole excretion is typically 600‒750 mOsm/day in subjects eating a typical Western diet. A daily urine osmole excretion of >1000 mOsm is consistent with solute diuresis. 
