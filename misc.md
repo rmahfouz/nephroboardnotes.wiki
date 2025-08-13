@@ -54,3 +54,7 @@ Current recommendations from ACOG suggest treatment for chronic hypertension if 
 Once hyperaldosteronism is confirmed, adrenal vein sampling may be performed in appropriate patients to distinguish between bilateral adrenal hyperplasia and unilateral disease, which is often due to an adrenal adenoma. The specificity of adrenal vein sampling can be improved by performing with cosyntropin infusion and normalizing the aldosterone-to-cortisol ratio. A lateralization ratio >4 suggests a unilateral source, and a ratio >18 suggests an aldosterone-producing adenoma. 
 
 Leptospirosis Hematogenous spread with accumulation in the tubulointerstitium leads to AKI, which appears as acute tubular necrosis (ATN) or acute interstitial nephritis (AIN) on kidney biopsy. Leptospirosis is also associated with potassium wasting caused by impaired sodium and potassium absorption in the thick ascending limb of the loop of Henle. 
+
+A 2019 retrospective study of patients with renal cell carcinoma treated with anti-VEGF therapy reported that calcium channel blockers and potassium-sparing diuretics were most effective at treating anti-VEGF-induced hypertension. 
+
+VEGF receptor inhibitors and TKIs are metabolized by the cytochrome CYP3A4 pathway. The non-dihydropyridine calcium channel blockers diltiazem and verapamil inhibit this pathway. Therefore, these agents should be avoided. Nifedipine has been demonstrated to induce VEGF in various tumor models and should also be avoided in this setting. 
