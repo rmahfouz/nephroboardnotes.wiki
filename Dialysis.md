@@ -56,3 +56,5 @@ Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea ni
 In hemodynamically stable patients with coagulase-negative Staphylococcus who are afebrile after 48 hours, catheter exchange over a guidewire is an appropriate strategy to achieve source control. Immediate removal of the catheter is indicated if a patient has severe sepsis, suspected metastatic seeding (i.e., endocarditis), or purulence from the exit site. Catheter removal is also indicated in patients with Staphylococcus aureus, Candida, or Pseudomonas bloodstream infection.
 
 Who requires angiography to evaluate and manage AVF dysfunction but receives chronic anticoagulation, should hold apixaban for 2 days before the angiogram and resume 2 days afterward. 
+
+Patients with high-flow fistulas (>1500 mL/min) are at risk for developing high-output heart failure, pulmonary hypertension, and right heart remodeling.
