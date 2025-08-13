@@ -18,3 +18,7 @@ Acyclovir can also cause crystal-induced AKI, but acyclovir crystals are needle-
 ![ok](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m1b2q7.png)
 
 showing renal tubular epithelial (RTE) cells (arrows in image), RTE casts (arrowhead in image)
+
+
+Oxalate nephropathy, most cases are attributable to fat malabsorption causing enhanced oxalate absorption, but ~15% of cases are thought to be caused by either overconsumption of dietary oxalate or oxalate precursors. Oxalate is found in spinach, nuts, and seeds, among other foods. Vitamin C (ascorbic acid) is metabolized to oxalate. Ingestion of more than 2 g/d has been postulated as a risk threshold. Calcium oxalate crystals can be seen on kidney biopsy, appearing as amorphous material in the tubule and demonstrating positive birefringence under polarized light.
+
