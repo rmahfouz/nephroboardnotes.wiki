@@ -52,3 +52,5 @@ The definition of preeclampsia, is an elevation of BP (systolic BP ≥140 mm Hg 
 Current recommendations from ACOG suggest treatment for chronic hypertension if the systolic BP is ≥160 mm Hg or the diastolic BP is ≥110 mm Hg.
 
 Once hyperaldosteronism is confirmed, adrenal vein sampling may be performed in appropriate patients to distinguish between bilateral adrenal hyperplasia and unilateral disease, which is often due to an adrenal adenoma. The specificity of adrenal vein sampling can be improved by performing with cosyntropin infusion and normalizing the aldosterone-to-cortisol ratio. A lateralization ratio >4 suggests a unilateral source, and a ratio >18 suggests an aldosterone-producing adenoma. 
+
+Leptospirosis Hematogenous spread with accumulation in the tubulointerstitium leads to AKI, which appears as acute tubular necrosis (ATN) or acute interstitial nephritis (AIN) on kidney biopsy. Leptospirosis is also associated with potassium wasting caused by impaired sodium and potassium absorption in the thick ascending limb of the loop of Henle. 
