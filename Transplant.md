@@ -15,3 +15,5 @@ the risk of BK nephropathy is highest in the first 2–6 months after transplant
 Sirolimus, an inhibitor of the mammalian target of rapamycin (mTORi), is an effective immunosuppressant agent used in kidney transplantation. It has several important side effects, including the potential to impair spermatogenesis, leading to a reduction in total sperm count and decreased pregnancy rates. Conversely, tacrolimus does not appear to significantly impact spermatogenesis.
 
 belatacept is associated with an increased risk of post-transplant lymphoproliferative disorder and is contraindicated in EBV-naïve patients.
+
+the microvascular inflammation (glomerulitis and peritubular capillaritis) and peritubular capillary C4d staining are suspicious for ABMR. Testing for the serologic presence of DSAs is the appropriate next step to confirm the diagnosis of ABMR.
