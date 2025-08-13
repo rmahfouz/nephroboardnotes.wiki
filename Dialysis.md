@@ -57,4 +57,7 @@ In hemodynamically stable patients with coagulase-negative Staphylococcus who ar
 
 Who requires angiography to evaluate and manage AVF dysfunction but receives chronic anticoagulation, should hold apixaban for 2 days before the angiogram and resume 2 days afterward. 
 
-Patients with high-flow fistulas (>1500 mL/min) are at risk for developing high-output heart failure, pulmonary hypertension, and right heart remodeling.
+Patients with high-flow fistulas (>1500 mL/min) are at risk for developing high-output heart failure, pulmonary hypertension, and right heart remodeling.  A fall in heart rate and an increase in BP with occlusion of the AVF, known as the Nicoladoni-Branham sign, is a bedside observation that can suggest significant hemodynamic effect of an AVF. 
+
+A flow-limiting or banding procedure is used to treat dialysis access–related steal syndrome. It can also be used in a patient with a high-flow fistula and evidence of high-output heart failure who requires HD access. 
+
