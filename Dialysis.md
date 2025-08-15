@@ -64,3 +64,5 @@ A flow-limiting or banding procedure is used to treat dialysis access–related 
 The main side effects of STS are nausea, vomiting, abdominal pain, and mild metabolic acidosis. In some cases, patients can develop a severe anion gap metabolic acidosis due to type B lactic acidosis. Patients who develop severe side effects should have the STS dose reduced; some may need to discontinue the drug entirely.
 
 Water and solute transport across the peritoneal membrane occurs via aquaporins, small pores, and large pores. Early in the dwell, transport is dominated by free water movement through aquaporin channels. This results in a reduction in sodium concentration in the dialysate and an increase in the sodium concentration in the blood. After 60–90 minutes, small pore transport predominates, allowing solutes such as sodium to be transported from the blood into the peritoneum via diffusion and convection. 
+
+Warfarin-induced skin necrosis is characterized by similar-appearing lesions with black eschar, but histologically no subcutaneous small vessel calcification is seen compared to calciphylaxis.
