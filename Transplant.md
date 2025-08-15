@@ -19,3 +19,6 @@ belatacept is associated with an increased risk of post-transplant lymphoprolife
 the microvascular inflammation (glomerulitis and peritubular capillaritis) and peritubular capillary C4d staining are suspicious for ABMR. Testing for the serologic presence of DSAs is the appropriate next step to confirm the diagnosis of ABMR.
 
 patients with CKD G3a–G3b who have PTH in the normal range and who are at high risk of fracture or who have osteoporosis by World Health Organization guidelines be treated with a bisphosphonate. One concern with using bisphosphonates in patients with advanced CKD or ESRD is causing or exacerbating adynamic bone disease; 
+
+Recipients of kidneys from donors with 2 APOL1 high risk alleles may be at higher risk of subsequent allograft failure. However, it is currently not recommended that APOL1 genotype alone be used to decline a kidney for a given recipient if the donor is otherwise suitable. Thus, finding an alternative to the intended recipient in this case is not necessary.
+
