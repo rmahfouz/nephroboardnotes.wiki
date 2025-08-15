@@ -54,3 +54,7 @@ Both SIADH and CSW are associated with hypo-osmolar hyponatremia, manifested by 
 
 Recurrent hypokalemia after a carbohydrate load is consistent with thyrotoxic periodic paralysis, which occurs more frequently in men of Asian ethnicity.
 A similar disorder, hypokalemic periodic paralysis, is caused by an autosomal dominant defect in skeletal muscle sodium or calcium channels but has the same precipitants and clinical presentation.
+
+patient with metastatic breast cancer and renal phosphorus wasting, the most likely etiology of hypophosphatemia is excess production of FGF-23, or tumor-induced osteomalacia (TIO).
+
+Increased FGF-23 secretion activates proximal renal tubular cells to internalize sodium phosphate cotransporters and reduce phosphate reabsorption. Furthermore, FGF-23 inhibits 1-α hydroxylase activity, thereby reducing calcitriol synthesis from 25-hydroxyvitamin D.
