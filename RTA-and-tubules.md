@@ -48,3 +48,5 @@ Tenofovir disoproxil fumarate (TDF) cause proximal RTA. Concomitant use of riton
 Polyuria is generally defined as urine output greater than 3–3.5 L/d. Optimally, the diagnosis of polyuria requires discontinuing IV fluids and then measuring the urine osmolality (Uosm). Uosm <150 mOsm/kg H2O indicates a water diuresis, whereas Uosm >300 mOsm/kg H2O indicates a solute diuresis in a patient with polyuria. Values of 150‒300 mOsm/kg H2O suggest a mixed diuresis.
 
 Urine osmole excretion is typically 600‒750 mOsm/day in subjects eating a typical Western diet. A daily urine osmole excretion of >1000 mOsm is consistent with solute diuresis. 
+
+Glycyrrhetinic acid produces mineralocorticoid excess effects by blocking 11-β-hydroxysteroid dehydrogenase type 2, leading to increased intracellular cortisol levels, which can activate the mineralocorticoid receptor. Glycyrrhetinic acid can also activate the mineralocorticoid receptor itself and block metabolism of aldosterone, producing further mineralocorticoid activity.
