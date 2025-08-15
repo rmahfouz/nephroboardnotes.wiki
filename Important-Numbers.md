@@ -3,10 +3,8 @@ FEphos = [phosphorus (urine) × creatinine (serum)] ÷ [phosphorus (serum) × cr
 
 FEphos greater than 5–20% suggests a renal etiology of hypophosphatemia. 
 
- 
 
 Patients with hypomagnesemia caused by GI losses will have FEMg <2%, and patients with hypomagnesemia caused by renal wasting will have FEMg >4%. 
-
 FEMg = (Mg (U) × Cr (S)) ÷ (0.7 × Mg (S) × Cr (U)) × 100% 
 
  
