@@ -23,3 +23,5 @@ Patients with FHH have a markedly decreased urine calcium-to-creatinine ratio (<
 Daily creatinine excretion for women and the elderly (due to decreased muscle mass) is expected to be 15–20 mg/kg/day.
 
 Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea nitrogen + non-urea nitrogen) = 6.25 × (X g + [30 mg/kg × Wt kg]). Some guidelines suggest a range of protein 0.8‒1.0 g/kg/day in patients with CKD.
+
+Functional iron deficiency (defined as a transferrin saturation <20% and a ferritin level <200 ng/mL)
