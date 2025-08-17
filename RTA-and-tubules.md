@@ -50,3 +50,6 @@ Polyuria is generally defined as urine output greater than 3–3.5 L/d. Optimall
 Urine osmole excretion is typically 600‒750 mOsm/day in subjects eating a typical Western diet. A daily urine osmole excretion of >1000 mOsm is consistent with solute diuresis. 
 
 Glycyrrhetinic acid produces mineralocorticoid excess effects by blocking 11-β-hydroxysteroid dehydrogenase type 2, leading to increased intracellular cortisol levels, which can activate the mineralocorticoid receptor. Glycyrrhetinic acid can also activate the mineralocorticoid receptor itself and block metabolism of aldosterone, producing further mineralocorticoid activity.
+
+
+Both potassium supplements and potassium-sparing diuretics have been used with some success in patients with hypokalemic periodic paralysis. Three small randomized trials have suggested that carbonic anhydrase inhibitors are effective at reducing the frequency of attacks. The mechanism is uncertain but may be related to triggering calcium-activated potassium channels on skeletal muscle. Patients with CACNA1S mutations may be more likely to respond to acetazolamide therapy.
