@@ -68,3 +68,5 @@ Chloroquine-resistant P. falciparum is found in nearly all regions where falcipa
 Atovaquone-proguanil is contraindicated in patients with creatinine clearance <30 mL/min. Proguanil is 100% metabolized by the kidney. Severe pancytopenia has been reported with its use among patients with advanced CKD. 
 
 MDMA (extasy) can cause a toxidrome consisting of hypertension, tachycardia, rhabdomyolysis, hyperpyrexia, and a constellation of neurologic symptoms starting with hyperactivity and anxiety that can progress to psychosis and delirium. MDMA can also induce AKI, acute liver injury, and acute hypotonic hyponatremia. 
+
+Thiamine deficiency may cause type B lactic acidosis.
