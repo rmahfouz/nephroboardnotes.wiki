@@ -22,3 +22,7 @@ patients with CKD G3a–G3b who have PTH in the normal range and who are at high
 
 Recipients of kidneys from donors with 2 APOL1 high risk alleles may be at higher risk of subsequent allograft failure. However, it is currently not recommended that APOL1 genotype alone be used to decline a kidney for a given recipient if the donor is otherwise suitable. Thus, finding an alternative to the intended recipient in this case is not necessary.
 
+Simvastatin is a CYP3A inhibitor that can promote cyclosporine toxicity; pravastatin and rosuvastatin are not metabolized via the CYP3A enzyme group and are preferred in patients with transplants who require statin therapy. 
+
+Glucocorticoids, such as prednisone, can induce CYP3A enzymes and P-glycoprotein, leading to increased cyclosporine metabolism or gastrointestinal secretion, respectively, and lower, not higher, whole blood cyclosporine trough levels.
+
