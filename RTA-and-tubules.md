@@ -53,3 +53,5 @@ Glycyrrhetinic acid produces mineralocorticoid excess effects by blocking 11-β-
 
 
 Both potassium supplements and potassium-sparing diuretics have been used with some success in patients with hypokalemic periodic paralysis. Three small randomized trials have suggested that carbonic anhydrase inhibitors are effective at reducing the frequency of attacks. The mechanism is uncertain but may be related to triggering calcium-activated potassium channels on skeletal muscle. Patients with CACNA1S mutations may be more likely to respond to acetazolamide therapy.
+Propranolol has been shown to be effective in thyrotoxic HPP but has no role in familial HPP.
+
