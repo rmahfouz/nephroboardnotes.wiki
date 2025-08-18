@@ -80,3 +80,5 @@ FF is the ratio of effluent flow (Qd plus ultrafiltration rate) to Qb, with a lo
 Therefore, FF is inversely proportional to the degree of dialysate saturation. The most used measure of clearance, Kt/V, may be calculated as follows:
 Per session Kt/V = [(total dialysate used) × (dialysate saturation of urea)] / (total body water).
 According to this equation, increasing dialysate saturation of urea by decreasing FF would lead to an improvement of per-session Kt/V. This improvement would translate to improved standard (weekly) Kt/V, which is determined by the per-session Kt/V and the number of sessions per week. The goal weekly Kt/V is 2.0.
+
+Although a rapidly progressing stenotic lesion at the venous anastomosis is the most common cause of graft thrombosis, it can also be caused by inflow stenosis, in-graft stenosis, or outflow stenosis farther away from the venous anastomosis. Elevated venous pressures during HD sessions suggest outflow stenosis as the etiology. Elevated URR is likely due to recirculation, which is a sign of outflow stenosis. 
