@@ -70,3 +70,6 @@ TINU is most likely an autoimmune disease that affects genetically susceptible p
 Patients typically present with nonspecific constitutional symptoms, including fever and flank pain, as well as proteinuria, hematuria, and sterile pyuria on urinalysis. Increased excretion of β2-microglobulin has been observed. Glycosuria in the presence of normal serum glucose levels has been reported in TINU syndrome, suggesting proximal tubular dysfunction. 
 
 Immediate immunosuppression at diagnosis of 1ry FSGS is not indicated in patients who are low risk for progressive disease. Factors that confer higher risk include serum creatinine level >1.5 mg/dL, >25% progressive decline in kidney function, and severe nephrotic syndrome (serum albumin level <2.5 g/dL, refractory edema, or thromboembolic event). After 3–6 months of observation, patients who are low risk (normal or stable eGFR, proteinuria <4 g/day, and low PLA2R levels or decline in PLA2R levels by >25%) can continued to be observed with supportive measures, without the addition of immunosuppression. 
+
+MN has been reported to be the most common form of glomerular disease arising after HSCT and is viewed as a manifestation of chronic GVHD in the kidney. 
+
