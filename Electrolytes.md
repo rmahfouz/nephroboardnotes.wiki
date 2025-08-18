@@ -58,3 +58,5 @@ A similar disorder, hypokalemic periodic paralysis, is caused by an autosomal do
 patient with metastatic breast cancer and renal phosphorus wasting, the most likely etiology of hypophosphatemia is excess production of FGF-23, or tumor-induced osteomalacia (TIO).
 
 Increased FGF-23 secretion activates proximal renal tubular cells to internalize sodium phosphate cotransporters and reduce phosphate reabsorption. Furthermore, FGF-23 inhibits 1-α hydroxylase activity, thereby reducing calcitriol synthesis from 25-hydroxyvitamin D.
+
+Baseline copeptin level of >21.4 pmol/L differentiates nephrogenic DI from other PP syndromes with 100% sensitivity and specificity. 
