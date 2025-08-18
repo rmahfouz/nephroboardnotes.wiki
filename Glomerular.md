@@ -74,4 +74,6 @@ Immediate immunosuppression at diagnosis of 1ry FSGS is not indicated in patient
 MN has been reported to be the most common form of glomerular disease arising after HSCT and is viewed as a manifestation of chronic GVHD in the kidney. 
 The M-type phospholipase A2 receptor (PLA2R) was first identified as the target antigen in approximately 70% of cases of primary MN, and multiple novel antigens have since been identified in anti-PLA2R-negative cases of primary MN, including THSD7A, NELL1, SEMA3B, and PCDH7. Recently, protocadherin FAT1 was identified as the target antigen in most cases of MN associated with HSCT. Antibodies against FAT1 were, moreover, found to be unique to post-HSCT MN as they were not identified in controls who also had MN but had not undergone HSCT.
 
+AL amyloidosis is associated with staining for a light chain clone on IF, typically lambda rather than kappa. On EM, amyloidosis has randomly arranged, nonbranching fibrils that are 8–12 nm in diameter. Light microscopy would be positive for Congo red staining of the amyloid fibrils. 
 
+Compared with IGN, fibrillary glomerulonephritis is much less likely to be associated with paraproteinemia. 
