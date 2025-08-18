@@ -69,3 +69,4 @@ Warfarin-induced skin necrosis is characterized by similar-appearing lesions wit
 
 Mönckeberg medial calcific sclerosis is also quite similar histologically to CUA, although the calcific deposits and findings of inflammation and necrosis affect larger central arteries and the muscular tunica media. Additionally, Mönckeberg medial calcific sclerosis can easily be distinguished clinically from calciphylaxis because it is not associated with cutaneous lesions.
 
+Refractory peritonitis as evidenced by ongoing symptoms of peritonitis and persistent PD effluent cell count >100 WBC/µL after 5 days of appropriate antibiotic therapy. Peritonitis caused by Pseudomonas should initially be treated with two anti-pseudomonal antibiotics. Despite early treatment, peritonitis caused by this organism is associated with a high rate of catheter removal. Pseudomonas aeruginosa is difficult to eradicate, in part due to biofilm formation on foreign bodies such as PD catheters.
