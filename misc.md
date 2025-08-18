@@ -70,3 +70,5 @@ Atovaquone-proguanil is contraindicated in patients with creatinine clearance <3
 MDMA (extasy) can cause a toxidrome consisting of hypertension, tachycardia, rhabdomyolysis, hyperpyrexia, and a constellation of neurologic symptoms starting with hyperactivity and anxiety that can progress to psychosis and delirium. MDMA can also induce AKI, acute liver injury, and acute hypotonic hyponatremia. 
 
 Thiamine deficiency may cause type B lactic acidosis.
+
+Levetiracetam, like other hydrophilic drugs with low protein-binding, has a volume of distribution approximating the total body water. In nephrotic syndrome, total body water can increase by as much as 30%, resulting in a massive increase in the volume of distribution of certain medications, reducing plasma levels as confirmed by this patient’s subtherapeutic levetiracetam level.
