@@ -77,3 +77,5 @@ The M-type phospholipase A2 receptor (PLA2R) was first identified as the target 
 AL amyloidosis is associated with staining for a light chain clone on IF, typically lambda rather than kappa. On EM, amyloidosis has randomly arranged, nonbranching fibrils that are 8–12 nm in diameter. Light microscopy would be positive for Congo red staining of the amyloid fibrils. 
 
 Compared with IGN, fibrillary glomerulonephritis is much less likely to be associated with paraproteinemia. 
+
+In patients with cryoglobulinemia and nephrotic-range proteinuria or progressive kidney injury, therapy may include immunosuppression with rituximab or cyclophosphamide, corticosteroids, and plasmapheresis. Plasmapheresis can remove existing cryoglobulins, but because it does not prevent the formation of new cryoglobulins, plasmapheresis should be combined with a B-cell–depleting therapy such as rituximab or cyclophosphamide. 
