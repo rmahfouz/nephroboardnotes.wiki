@@ -76,3 +76,5 @@ Levetiracetam, like other hydrophilic drugs with low protein-binding, has a volu
 Adjusted serum creatinine = serum creatinine × [1 + (cumulative fluid balance)/TBW] or serum creatinine × [New TBW/Original TBW]
 
 Consumption of more than three alcoholic drinks daily may cause or exacerbate hypertension. Several mechanisms for this phenomenon have been described, including increased intracellular calcium concentrations and increased vascular reactivity.
+
+Renovascular hypertension is a result of the narrowing of arteries in the kidney. Imaging involves ultrasonography with duplex Doppler analysis to measure resistive indices (RIs). RI >0.7 indicates pathological resistance to flow.
