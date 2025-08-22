@@ -72,3 +72,5 @@ MDMA (extasy) can cause a toxidrome consisting of hypertension, tachycardia, rha
 Thiamine deficiency may cause type B lactic acidosis.
 
 Levetiracetam, like other hydrophilic drugs with low protein-binding, has a volume of distribution approximating the total body water. In nephrotic syndrome, total body water can increase by as much as 30%, resulting in a massive increase in the volume of distribution of certain medications, reducing plasma levels as confirmed by this patient’s subtherapeutic levetiracetam level.
+
+Adjusted serum creatinine = serum creatinine × [1 + (cumulative fluid balance)/TBW] or serum creatinine × [New TBW/Original TBW]
