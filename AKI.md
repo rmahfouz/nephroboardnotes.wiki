@@ -21,3 +21,5 @@ In aHUS, because some of these cases relate to an acquired antibody to factor H 
 
 The presentation of thrombotic thrombocytopenia purpura (TTP) can overlap with that of HUS but typically has more prominent neurologic involvement and often lower platelet counts. TTP is caused by an inherited or acquired deficiency of ADAMTS-13. A plasma ADAMTS-13 activity >10% effectively excludes this diagnosis.
 
+The diagnosis of renal cortical necrosis can often be confirmed by CT imaging showing a thin rim of enhancement in the subcapsular area without enhancement in the renal cortex. There is no specific therapy for this type of AKI, and many patients require dialysis, although some may experience partial renal recovery.
+![image](https://education.asn-online.org/file.php/1/ksapv9m2b1q14.png)
