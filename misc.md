@@ -78,3 +78,6 @@ Adjusted serum creatinine = serum creatinine × [1 + (cumulative fluid balance)/
 Consumption of more than three alcoholic drinks daily may cause or exacerbate hypertension. Several mechanisms for this phenomenon have been described, including increased intracellular calcium concentrations and increased vascular reactivity.
 
 Renovascular hypertension is a result of the narrowing of arteries in the kidney. Imaging involves ultrasonography with duplex Doppler analysis to measure resistive indices (RIs). RI >0.7 indicates pathological resistance to flow.
+
+Propafol has been associated with a variety of urinary abnormalities. One of the most commonly reported observations is the appearance of green urine after propofol administration; this is due to the presence of phenolic green metabolites in the urine. Less commonly reported is the appearance of cloudy or pink urine due to the presence of uric acid crystals. Propofol is structurally similar to probenecid, and it is thought that this similarity results in a uricosuric effect leading to increased uric acid excretion. Risk factors for precipitation include a low urine pH and inadequate fluid replacement. No treatment is necessary because these effects on urine appearance are self-limited and resolve shortly after stopping propofol.
+
