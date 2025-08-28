@@ -60,3 +60,5 @@ patient with metastatic breast cancer and renal phosphorus wasting, the most lik
 Increased FGF-23 secretion activates proximal renal tubular cells to internalize sodium phosphate cotransporters and reduce phosphate reabsorption. Furthermore, FGF-23 inhibits 1-α hydroxylase activity, thereby reducing calcitriol synthesis from 25-hydroxyvitamin D.
 
 Baseline copeptin level of >21.4 pmol/L differentiates nephrogenic DI from other PP syndromes with 100% sensitivity and specificity. 
+
+Patiromer calcium sorbitex (PCS), similar to SZC, is another cation-exchange resin. However, PCS primarily works in the colon, whereas SZC works in both the small bowel and the colon. In a patient with a history of colectomy, PCS would not be the best option. Patiromer also causes hypomagnesemia.
