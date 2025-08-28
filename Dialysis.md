@@ -82,3 +82,12 @@ Per session Kt/V = [(total dialysate used) × (dialysate saturation of urea)] / 
 According to this equation, increasing dialysate saturation of urea by decreasing FF would lead to an improvement of per-session Kt/V. This improvement would translate to improved standard (weekly) Kt/V, which is determined by the per-session Kt/V and the number of sessions per week. The goal weekly Kt/V is 2.0.
 
 Although a rapidly progressing stenotic lesion at the venous anastomosis is the most common cause of graft thrombosis, it can also be caused by inflow stenosis, in-graft stenosis, or outflow stenosis farther away from the venous anastomosis. Elevated venous pressures during HD sessions suggest outflow stenosis as the etiology. Elevated URR is likely due to recirculation, which is a sign of outflow stenosis. 
+
+Studies have reported a dose-response relationship between dialysis intensity and pregnancy outcomes. In a comparative study, women who dialyzed >36 hours/week had higher live-birth rates (85% versus 48%), longer gestational age (36 weeks versus 27 weeks), and higher infant birth weights as compared with women dialyzed <20 hours/week. Erythropoietin does not cross the placenta and is considered safe in pregnancy.
+
+RO membranes require a specific temperature range for effectiveness, and if cooled or heated above this range, they will contract or expand, respectively, leading to selectivity failure. Endotoxin removed by RO. Note that deionization (DI) tanks can also be used to remove endotoxin ionically but require constant replenishment, making long-term use problematic. DI tanks are primarily used as a backup system in conjunction with large RO membranes. 
+
+Carbon filters adsorb chloramines and free chlorine, which may cause hemolysis and occasionally fever, but a change in the color of blood in the venous portion of the dialysate circuit (“port wine” appearance) would also be expected.
+
+Sodium resins (i.e., water softeners) are used to exchange calcium, magnesium, and other substances in the water supply for sodium. Excess calcium or magnesium in the dialysate could cause hypercalcemia or hypermagnesemia,
+
