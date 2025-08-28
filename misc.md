@@ -87,3 +87,5 @@ Normally, nocturnal BP decreases by 10–20% from daytime levels. A decrease of 
 
 While specific treatment strategies for hypertensive urgency have not been rigorously evaluated, the recommended BP reduction target is approximately 25% over 24‒48 hours. Oral antihypertensives, such as labetalol, are the most appropriate initial management option to achieve this goal. 
 
+
+
