@@ -62,3 +62,6 @@ Increased FGF-23 secretion activates proximal renal tubular cells to internalize
 Baseline copeptin level of >21.4 pmol/L differentiates nephrogenic DI from other PP syndromes with 100% sensitivity and specificity. 
 
 Patiromer calcium sorbitex (PCS), similar to SZC, is another cation-exchange resin. However, PCS primarily works in the colon, whereas SZC works in both the small bowel and the colon. In a patient with a history of colectomy, PCS would not be the best option. Patiromer also causes hypomagnesemia.
+
+Phosphorus in plant-based protein is less bioavailable than that in animal sources.
+
