@@ -1,10 +1,6 @@
 distal hypoperfusion ischemia syndrome (DHIS)  should urgently undergo arteriography to evaluate his native arterial vessels. Suitable lesions may be treated with angioplasty. In case of a large anastomosis and high flow fistula, distal revascularization with interval ligation (DRIL) or banding that may be accomplished by a variety of surgical or endovascular techniques can sometimes salvage the access. If no correctable cause of DHIS is identified, the fistula should be ligated. 
 
- 
-
-(CDC) recommends that patients with ESRD who have never been vaccinated against pneumococci (or patients for whom the vaccination history is unknown or incomplete) receive one dose of PCV13 followed by one dose of 23-valent pneumococcal polysaccharide vaccine (PPSV23) at least 8 weeks later. A second dose of PPSV23 should be administered 5 years later to complete the sequence. The vaccines should not be delivered simultaneously. If the patient has received PPSV23 first, PCV13 vaccination should be delayed 1 year. Hospitalization for any reason represents an opportunity to initiate or enhance a vaccination program. 
-
- 
+The United States Centers for Disease Control and Prevention (CDC) recommends that patients with ESRD who have never been vaccinated against pneumococci (or patients for whom the vaccination history is unknown or incomplete) receive one dose of PCV15 followed by one dose of 23-valent pneumococcal polysaccharide vaccine (PPSV23) at least one year later. A second dose of PCV 23 is not needed. Alternatively, a patient can receive one dose of PCV20 or 21 and not require a second vaccination. The vaccines should not be delivered simultaneously. If the patient has received PPSV23 first, PCV13 vaccination should be delayed 1 year. Hospitalization for any reason represents an opportunity to initiate or enhance a vaccination program. 
 
 “Type A” (acute hypersensitivity) reactions typically occur within 15 minutes of initiation of dialysis and are associated with severe manifestations consistent with anaphylaxis. These are thought to be related to preformed immunoglobulin E (IgE) antibodies. The classic example is an allergy to ethylene oxide sterilant. 
 
