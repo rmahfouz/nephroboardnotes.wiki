@@ -24,6 +24,7 @@ Estimated protein intake = 6.25 × total urine nitrogen = 6.25 × (urine urea ni
 Functional iron deficiency (defined as a transferrin saturation <20% and a ferritin level <200 ng/mL)
 
 The creatinine concentration can be corrected for the degree of volume expansion by multiplying by a correction factor that accounts for expansion of total body water: 
+
 ![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksapv8m2q15eq1.png)
 
 TBW represents total body water, estimated as 0.5 × admission weight, and ∑ represents the cumulative daily fluid balance.
