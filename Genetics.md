@@ -8,7 +8,7 @@ Angiokeratomas are a common dermatological manifestation of Fabry disease, seen 
 
 Renal manifestations of Wilson disease include proximal and distal renal tubular acidosis (RTA). Distal RTA may lead to nephrocalcinosis and nephrolithiasis caused by hypercalciuria, hypocitraturia, and persistently high urine pH, favoring precipitation of calcium phosphate stones.
  
-In patients with a positive family history of ADPKD, the presence of a total of ≥3 kidney cysts at age 15–39 years and ≥2 cysts in each kidney at age 40–59 years is sufficient to diagnose ADPKD.
+The revised Ravine criteria (also called the Pei-Ravine criteria) for ADPKD uses ultrasound findings to diagnose ADPKD in individuals with a family history of ADPKD. These criteria include the presence of ≥3 unilateral or bilateral kidney cysts in those aged 15–39 years, ≥2 cysts in each kidney in those aged 40–59 years, ≥4 cysts in each kidney in those aged ≥60 years. For those without a clear family history of ADPKD, the presence of ≥10 cysts in each kidney has been used to diagnose ADPKD.  
 
 Medullary sponge kidney (MSK) is a congenital, but not necessarily genetic, disorder characterized by cystic dilation of the collecting tubules. MSK presents with hematuria, nephrolithiasis, nephrocalcinosis, urinary tract infections, and partial distal renal tubular acidosis. Kidney function is usually normal. Imaging demonstrates calcification and microcystic dilation of the papillae and hypo- and hyperechoic areas within medullary pyramids, which acquire a “blush,” “paintbrush,” or “bouquet of flowers” appearance on contrast imaging.
 
