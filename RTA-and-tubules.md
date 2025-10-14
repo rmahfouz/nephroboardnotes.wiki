@@ -61,3 +61,5 @@ Because amiloride blocks the epithelial sodium channel of the principal cell, it
 
 The ammonium loading test is the gold standard to diagnose a distal RTA but is not necessary in a patient with overt hyperchloremic metabolic acidosis and aberrantly high urinary pH.
 
+Some patients with Sjögren syndrome (up to 25%) have been found to lack the H+ ATPase on the luminal membrane of the α-intercalated cells of the distal nephron. Some patients may also generate antibodies against carbonic anhydrase in these cells, preventing generation of H+ and regeneration of HCO3-. These defects lead to both impaired hydrogen ion secretion and potassium reabsorption. The resulting metabolic acidosis also leads to increased distal tubular sodium delivery, as the decreased filtered load of bicarbonate leads to less sodium-bicarbonate reabsorption in the proximal tubule with increased distal sodium delivery, further enhancing urinary potassium losses. Urine pH is relatively alkaline due to impaired distal H+ secretion.
+
