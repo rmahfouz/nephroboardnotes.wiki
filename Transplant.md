@@ -27,3 +27,5 @@ Simvastatin is a CYP3A inhibitor that can promote cyclosporine toxicity; pravast
 Glucocorticoids, such as prednisone, can induce CYP3A enzymes and P-glycoprotein, leading to increased cyclosporine metabolism or gastrointestinal secretion, respectively, and lower, not higher, whole blood cyclosporine trough levels.
 
 The recommended waiting times between cancer remission and listing for kidney transplant range from 2 to 5 years, based on the type of malignancy, except for low-grade cancers such as prostate cancer (Gleason score ≤6), superficial non-melanoma skin cancer, and incidentally detected kidney tumors (≤1 cm in maximum diameter). Kidney ultrasound to screen for renal cell carcinoma is recommended in the following cases: duration of dialysis ≥3 years, analgesic nephropathy, family history of renal cancer, and acquired cystic kidney disease. 
+
+Pregnancy outcomes in kidney transplant recipients are generally excellent, although recipients have a higher risk of hypertension, preeclampsia, preterm birth, and cesarean section.
