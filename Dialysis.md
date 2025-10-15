@@ -88,3 +88,13 @@ Carbon filters adsorb chloramines and free chlorine, which may cause hemolysis a
 Sodium resins (i.e., water softeners) are used to exchange calcium, magnesium, and other substances in the water supply for sodium. Excess calcium or magnesium in the dialysate could cause hypercalcemia or hypermagnesemia,
 
 The best approach to prevent filter thrombosis in this patient during CVVHDF is to increase the pre-filter replacement fluid rate, which serves to dilute the blood in the hemofilter and thereby reduce the viscosity and the concentration of clotting factors, reducing the tendency to thrombosis. Increasing, rather than decreasing, the blood flow rate may also help to prevent thrombosis related to stasis, but only if the vascular access can support the higher flows. If the vascular access is inadequate to support higher blood flow, machine alarms can cause interruption of the treatment and enhance the risk of system thrombosis. Heparin would be contraindicated in a patient with hemorrhage because it is not cleared by passage of blood through the dialysis filter. Increasing the ultrafiltration target would increase hemoconcentration and increase the risk of filter thrombosis. Increasing the post-filter fluid replacement would not address thrombosis in the filter and would require additional ultrafiltration in order to maintain net even fluid balance.
+
+The water supply may become contaminated by a variety of toxins. Nitrates, commonly found in fertilizers, are typically removed by reverse osmosis during the water purification process. Nitrate contamination of the dialysate water supply has been linked to acute hemolytic anemia. Nitrate contamination of well water has also been associated with methemoglobinemia. The acute onset of chest pain and back pain and skin pigmentation changes are all consistent with hemolysis, as is the pink-tinged serum after centrifugation. Chloramine contamination can also cause hemolysis.
+
+Sulfate contamination of the dialysis water supply typically results in metabolic acidosis but not hemolysis.
+
+Lead contamination of the water supply usually results in peripheral neuropathy and cognitive changes. It would not be expected to cause hemolysis.
+
+Fluoride contamination of the water supply may cause nonspecific symptoms such as pruritus, chest pain, and nausea. In severe cases, fluoride intoxication may cause cardiac arrest.
+
+Endotoxin contamination typically results in pyrogenic reactions, not hemolytic anemia.
