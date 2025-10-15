@@ -22,12 +22,3 @@ showing renal tubular epithelial (RTE) cells (arrows in image), RTE casts (arrow
 
 Oxalate nephropathy, most cases are attributable to fat malabsorption causing enhanced oxalate absorption, but ~15% of cases are thought to be caused by either overconsumption of dietary oxalate or oxalate precursors. Oxalate is found in spinach, nuts, and seeds, among other foods. Vitamin C (ascorbic acid) is metabolized to oxalate. Ingestion of more than 2 g/d has been postulated as a risk threshold. Calcium oxalate crystals can be seen on kidney biopsy, appearing as amorphous material in the tubule and demonstrating positive birefringence under polarized light.
 
-The contribution of urea to the daily excretion can also be calculated by converting urea to mOsm:
-Grams of urea urine nitrogen, divide by urine volume. = x g/L then divide by 10 to change to g/dL.
-Then divide by 2.8 to change to mOsm/L. Then multiply by urine volume/24 hours.
-
-The sodium plus potassium and accompanying anions account for additional urinary osmoles (2 × [Na mEq/L + K mEq/L] × 6 L/day= X mOsm). Thus, the major contributor to the urinary osmoles in this case is urea nitrogen.
-
-The urine urea nitrogen can also be used to estimate protein intake: 
-Calculated protein intake = [urine urea nitrogen + (weight in kg × 0.031 g nitrogen per kg per day) × 6.25. 
-Current guidelines for adult women without CKD suggest a target dietary protein of 0.8 g/kg per day.
