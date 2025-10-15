@@ -29,3 +29,12 @@ The creatinine concentration can be corrected for the degree of volume expansion
 
 TBW represents total body water, estimated as 0.5 × admission weight, and ∑ represents the cumulative daily fluid balance.
 
+The contribution of urea to the daily excretion can also be calculated by converting urea to mOsm:
+Grams of urea urine nitrogen, divide by urine volume. = x g/L then divide by 10 to change to g/dL.
+Then divide by 2.8 to change to mOsm/L. Then multiply by urine volume/24 hours.
+
+The sodium plus potassium and accompanying anions account for additional urinary osmoles (2 × [Na mEq/L + K mEq/L] × 6 L/day= X mOsm). Thus, the major contributor to the urinary osmoles in this case is urea nitrogen.
+
+The urine urea nitrogen can also be used to estimate protein intake: 
+Calculated protein intake = [urine urea nitrogen + (weight in kg × 0.031 g nitrogen per kg per day) × 6.25. 
+Current guidelines for adult women without CKD suggest a target dietary protein of 0.8 g/kg per day.
