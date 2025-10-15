@@ -66,3 +66,5 @@ Patiromer calcium sorbitex (PCS), similar to SZC, is another cation-exchange res
 Phosphorus in plant-based protein is less bioavailable than that in animal sources.
 
 The best next step in management of this patient with humoral hypercalcemia of malignancy, who has not responded adequately to IV fluid, bisphosphonate, and calcitonin is denosumab.
+
+sodium polystyrene sulfonate (SPS) aka Kayexalate has serious gastrointestinal complications such as colonic necrosis.
