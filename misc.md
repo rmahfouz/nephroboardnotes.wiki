@@ -94,3 +94,7 @@ Combined hormonal contraception contains an estrogen compound, and these methods
 Calcinosis cutis is caused by calcium phosphate deposition in cutaneous and subcutaneous tissues. There are five types of calcinosis cutis: dystrophic, metastatic, idiopathic, iatrogenic, and calciphylaxis. CT findings in calcinosis cutis include cystic lesions containing fluid and layering of calcium, known as the sedimentation sign. The goal of treatment has been to reduce the calcium × phosphate product to <50.
 
 
+![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q17a.jpg)
+
+Reversed or absent diastolic flow indicates increased vascular resistance in either small intrarenal or large extrarenal vessels (impaired venous outflow in this context). However, this finding is not specific to RVT and may also occur with acute rejection, acute tubular necrosis, or vascular kinking. 
+
