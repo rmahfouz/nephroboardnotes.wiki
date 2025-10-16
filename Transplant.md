@@ -29,3 +29,5 @@ Glucocorticoids, such as prednisone, can induce CYP3A enzymes and P-glycoprotein
 The recommended waiting times between cancer remission and listing for kidney transplant range from 2 to 5 years, based on the type of malignancy, except for low-grade cancers such as prostate cancer (Gleason score ≤6), superficial non-melanoma skin cancer, and incidentally detected kidney tumors (≤1 cm in maximum diameter). Kidney ultrasound to screen for renal cell carcinoma is recommended in the following cases: duration of dialysis ≥3 years, analgesic nephropathy, family history of renal cancer, and acquired cystic kidney disease. 
 
 Pregnancy outcomes in kidney transplant recipients are generally excellent, although recipients have a higher risk of hypertension, preeclampsia, preterm birth, and cesarean section.
+
+There are many important drug interactions with tacrolimus. For example, anticonvulsants (such as carbamazepine and phenobarbital) can decrease levels whereas certain antibiotics (such as macrolides and quinolones) and grapefruit juice can increase levels due to CYP3A4 induction or inhibition, respectively. 
