@@ -98,3 +98,6 @@ Calcinosis cutis is caused by calcium phosphate deposition in cutaneous and subc
 
 Reversed or absent diastolic flow indicates increased vascular resistance in either small intrarenal or large extrarenal vessels (impaired venous outflow in this context). However, this finding is not specific to RVT and may also occur with acute rejection, acute tubular necrosis, or vascular kinking. 
 In renal artery stenosis (typically at the anastomosis), the arterial Doppler shows a rounded systolic waveform with reduced peak velocity, without diastolic flow reversal.
+
+
+Patient, with symptoms of hypotension but paradoxical hypertension by standard BP measurement, should have Osler’s maneuver performed which involves inflation of the BP cuff to a level higher than systolic BP followed by palpation of the radial or brachial artery. If the artery is pulseless but palpable, the patient is classified as being “Osler positive.” Patients who are Osler positive are likely to have pseudohypertension, in which BP readings are falsely elevated due to sclerosis of the large arteries. 
