@@ -98,3 +98,5 @@ Lead contamination of the water supply usually results in peripheral neuropathy 
 Fluoride contamination of the water supply may cause nonspecific symptoms such as pruritus, chest pain, and nausea. In severe cases, fluoride intoxication may cause cardiac arrest.
 
 Endotoxin contamination typically results in pyrogenic reactions, not hemolytic anemia.
+
+![alt](https://www.researchgate.net/profile/Vincenzo-La-Milia/publication/44665437/figure/fig1/AS:339478339178497@1457949351461/Traditional-curves-of-peritoneal-equilibration-and-classes-of-transporters-assessed-as_W640.jpg)
