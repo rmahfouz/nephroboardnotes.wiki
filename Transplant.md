@@ -35,4 +35,5 @@ There are many important drug interactions with tacrolimus. For example, anticon
 ![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15a.png)
 ![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15c.png)
 ![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15b.png)
+
 The pathology images demonstrate moderate to severe inflammatory changes in the peritubular capillaries and glomerulitis. There is also diffuse linear C4d staining in the peritubular capillaries by both IF and immunohistochemistry. In the absence of tubulointerstitial inflammation or intimal arteritis, these findings are diagnostic of active ABMR without cell-mediated rejection.
