@@ -97,4 +97,4 @@ Calcinosis cutis is caused by calcium phosphate deposition in cutaneous and subc
 ![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q17a.jpg)
 
 Reversed or absent diastolic flow indicates increased vascular resistance in either small intrarenal or large extrarenal vessels (impaired venous outflow in this context). However, this finding is not specific to RVT and may also occur with acute rejection, acute tubular necrosis, or vascular kinking. 
-
+In renal artery stenosis (typically at the anastomosis), the arterial Doppler shows a rounded systolic waveform with reduced peak velocity, without diastolic flow reversal.
