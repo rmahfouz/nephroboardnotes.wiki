@@ -99,4 +99,4 @@ Fluoride contamination of the water supply may cause nonspecific symptoms such a
 
 Endotoxin contamination typically results in pyrogenic reactions, not hemolytic anemia.
 
-![alt](https://www.researchgate.net/profile/Vincenzo-La-Milia/publication/44665437/figure/fig1/AS:339478339178497@1457949351461/Traditional-curves-of-peritoneal-equilibration-and-classes-of-transporters-assessed-as_W640.jpg)
+![alt](https://i0.wp.com/abdominalkey.com/wp-content/uploads/2019/07/f53-01-9780323478717.jpg?w=960)
