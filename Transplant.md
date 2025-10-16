@@ -31,3 +31,8 @@ The recommended waiting times between cancer remission and listing for kidney tr
 Pregnancy outcomes in kidney transplant recipients are generally excellent, although recipients have a higher risk of hypertension, preeclampsia, preterm birth, and cesarean section.
 
 There are many important drug interactions with tacrolimus. For example, anticonvulsants (such as carbamazepine and phenobarbital) can decrease levels whereas certain antibiotics (such as macrolides and quinolones) and grapefruit juice can increase levels due to CYP3A4 induction or inhibition, respectively. 
+
+![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15a.png)
+![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15c.png)
+![alt](https://education.asn-online.org/file.php/1/Quiz_Question_Images/ksap11m1b1q15b.png)
+The pathology images demonstrate moderate to severe inflammatory changes in the peritubular capillaries and glomerulitis. There is also diffuse linear C4d staining in the peritubular capillaries by both IF and immunohistochemistry. In the absence of tubulointerstitial inflammation or intimal arteritis, these findings are diagnostic of active ABMR without cell-mediated rejection.
