@@ -103,3 +103,8 @@ In renal artery stenosis (typically at the anastomosis), the arterial Doppler sh
 Patient, with symptoms of hypotension but paradoxical hypertension by standard BP measurement, should have Osler’s maneuver performed which involves inflation of the BP cuff to a level higher than systolic BP followed by palpation of the radial or brachial artery. If the artery is pulseless but palpable, the patient is classified as being “Osler positive.” Patients who are Osler positive are likely to have pseudohypertension, in which BP readings are falsely elevated due to sclerosis of the large arteries. 
 
 Kidney lesions <1 cm are often benign or slow growing, and biopsy findings are low yield and not recommended for these small lesions. However, because some small kidney masses may be malignant, they should not be ignored. Further evaluation is warranted with serial follow-up imaging (MRI, ultrasound, or CT scan) at 6 months to monitor for stability, growth, or change in morphology.
+
+The most common causes of TMA in pregnancy are preeclampsia and the syndrome of hemolysis, elevated liver enzyme levels, and low platelets (HELLP). Less commonly, TMA can result from TTP, or aHUS.
+
+Toluene inhalation classically leads to a normal anion gap metabolic acidosis. Toluene is metabolized to hippuric acid, which is excreted in the urine, often leading to a distal renal tubular acidosis due to impaired ammonium excretion. Ketonuria would not be expected.
+
