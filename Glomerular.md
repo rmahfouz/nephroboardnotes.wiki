@@ -98,3 +98,4 @@ Lupus Podocytopathy occurs in up to 1% of biopsy specimens from patients with lu
 
 Sparsentan, an oral dual endothelin and angiotensin II receptor antagonist, was recently approved by the FDA for high-risk patients with IgAN based on its ability to reduce proteinuria. A more recent trial demonstrated a slowing of eGFR decline in patients treated with sparsentan compared with irbesartan. However, patients were not included in the trial if their eGFR was <30 mL/min/1.73 m2. Sparsentan must not be co-administered with ARBs. 
 
+Delayed-release budesonide to reduce proteinuria received accelerated FDA approval for the treatment of adults with primary IgAN at risk of rapid disease progression. This study included patients who had eGFR 35–90 mL/min/1.73 m2 and urinary protein excretion >1 g/day and who were already prescribed the maximum tolerated dose of an ACEI or ARB. 
