@@ -45,3 +45,5 @@ CMV infection is one of the leading causes of leukopenia post-transplant. Risk f
 Trimethoprim-sulfamethoxazole, typically used for Pneumocystis jirovecii prophylaxis, may cause pancytopenia and bone marrow suppression.
 
 PTE is defined as a persistent (>6 months) elevation in hemoglobin (>17 g/dL) or hematocrit (>51%) after kidney transplantation. First-line treatment for PTE includes prescribing an ACEI or ARB. Therapeutic phlebotomy is occasionally required to manage PTE. Phlebotomy should be considered for patients who do not adequately respond to ACEIs or ARBs and for patients with hemoglobin >18.5 g/dL or hematocrit >55%. Phlebotomy should also be considered for patients with thrombotic complications. 
+
+Retrograde urethrocystoscopy with evaluation of bladder volume is the best next step for a patient who has a history of transitional cell carcinoma and has been anuric for several years.
