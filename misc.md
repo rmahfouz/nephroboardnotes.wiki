@@ -116,3 +116,5 @@ Heavy metal toxicity due to exposure to lead, cadmium, and mercury has been asso
 Cadmium toxicity may cause interstitial injury leading to glycosuria, phosphaturia, and hypercalciuria, as well as increased excretion of low-molecular-weight proteins, including β2-microglobulin. Nephrolithiasis due to hypercalciuria is more prevalent with cadmium toxicity. Bone pain and fractures attributed to osteomalacia and osteoporosis also may occur in individuals exposed to cadmium.
 
 Aristolochic acid nephropathy is caused by excessive intake of herbs containing aristolochic acid. This condition is characterized by extensive interstitial fibrosis and tubular atrophy with sparing of the glomeruli. The disease is associated with Fanconi syndrome and typically manifested by glycosuria and low-molecular-weight proteinuria. Aristolochic acid nephropathy is distinguished by rapid progression of CKD and a high risk of urothelial malignancy.
+
+UNa levels >75 mEq/L generally indicate an adequate natriuretic response. As a result, increasing the loop diuretic dose further is unlikely to enhance diuresis significantly.
