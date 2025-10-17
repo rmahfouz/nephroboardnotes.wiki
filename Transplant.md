@@ -39,3 +39,8 @@ There are many important drug interactions with tacrolimus. For example, anticon
 The pathology images demonstrate moderate to severe inflammatory changes in the peritubular capillaries and glomerulitis. There is also diffuse linear C4d staining in the peritubular capillaries by both IF and immunohistochemistry. In the absence of tubulointerstitial inflammation or intimal arteritis, these findings are diagnostic of active ABMR without cell-mediated rejection.
 
 Treatment for patients who are unable to tolerate mycophenolate (e.g., gastrointestinal complications) is sometimes switched to azathioprine. However, azathioprine should be avoided (or used very cautiously at low doses) in patients receiving allopurinol. As an inhibitor of xanthine oxidase, allopurinol blocks the metabolic inactivation of azathioprine, leading to accumulation of the active metabolite 6-MP that may cause severe myelosuppression.
+
+CMV infection is one of the leading causes of leukopenia post-transplant. Risk factors include lymphocyte-depleting induction and donor-recipient CMV mismatch.
+
+Trimethoprim-sulfamethoxazole, typically used for Pneumocystis jirovecii prophylaxis, may cause pancytopenia and bone marrow suppression.
+
