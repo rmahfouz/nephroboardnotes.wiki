@@ -102,3 +102,7 @@ Endotoxin contamination typically results in pyrogenic reactions, not hemolytic 
 ![alt](https://i0.wp.com/abdominalkey.com/wp-content/uploads/2019/07/f53-01-9780323478717.jpg?w=960)
 Patients with high transport characteristics are able to achieve a D/P creatinine of >0.8 at 4 hours. Patients with low transport characteristics have a creatinine D/P of <0.5. 
 Thus, patients with low transport characteristics require longer dwell times to achieve effective urea clearance.
+
+The primary determinant of clearance of small molecules (e.g., urea, potassium) with CRRT (i.e., “CRRT dose”) is the total effluent rate. For CVVHDF:
+Total effluent rate = replacement fluid rate + dialysate rate + net ultrafiltration rate
+Blood flow rate typically has minimal impact on solute clearance in CRRT and consequently is not generally considered part of CRRT dose. This contrasts with intermittent HD, in which blood flow rate is typically lower than dialysate flow rate and thus has a major impact on solute clearance. In CRRT, blood flow rate is usually much higher than the total effluent rate, so the total effluent rate can be thought of as the dose-limiting element of the prescription.
