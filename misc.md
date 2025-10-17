@@ -108,3 +108,6 @@ The most common causes of TMA in pregnancy are preeclampsia and the syndrome of 
 
 Toluene inhalation classically leads to a normal anion gap metabolic acidosis. Toluene is metabolized to hippuric acid, which is excreted in the urine, often leading to a distal renal tubular acidosis due to impaired ammonium excretion. Ketonuria would not be expected.
 
+ABD is characterized by low bone turnover and lack of activity by both osteoblasts and osteoclasts. It may develop due to insufficient PTH stimulation and is worsened by skeletal resistance to the action of PTH in the setting of uremia. The gold standard for the diagnosis of ABD is a bone biopsy; however, the combination of a low intact PTH level and low bone alkaline phosphatase is suggestive of ABD.
+Cinacalcet, a calcimimetic, indirectly suppresses PTH secretion by activating the calcium-sensing receptor on parathyroid glands, leading to reduced bone turnover. In a patient with a suppressed PTH, cinacalcet should be discontinued. Similarly, calcitriol should either be reduced or discontinued to decrease PTH suppression.
+
