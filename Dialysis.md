@@ -109,6 +109,8 @@ Blood flow rate typically has minimal impact on solute clearance in CRRT and con
 
 The goal Kt/V for patients using home HD is >2.1. The most common approach to prescribing home HD in the United States is the low dialysate volume approach. This method aims to maximally saturate the dialysate used by lowering the flow fraction (or the ratio of dialysate flow rate to blood flow rate), allowing for less total dialysate to be used.
 
-![alt](https://www.renalfellow.org/wp-content/uploads/2019/08/H1.png)
+Increasing the blood flow rate would decrease the time, but small solute clearance would not be affected, because the fixed flow fraction inherent to the machine would lead to a concomitant increase in the dialysate flow rate. Decreased time would result in greater ultrafiltration rates and, additionally, could potentially worsen his hypervolemia.
 
-![alt](https://www.renalfellow.org/wp-content/uploads/2019/08/H2-1-840x54.png)
+The dialysate flow rate is a dependent variable in home HD; the prescriber determines the blood flow rate and the flow fraction, and the machine determines the dialysis flow rate to achieve the intended flow fraction. The value is not adjusted by the prescriber independently. 
+
+https://www.renalfellow.org/2019/08/30/home-hemodialysis-writing-a-prescription/
