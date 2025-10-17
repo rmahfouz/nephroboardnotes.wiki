@@ -106,3 +106,9 @@ Thus, patients with low transport characteristics require longer dwell times to 
 The primary determinant of clearance of small molecules (e.g., urea, potassium) with CRRT (i.e., “CRRT dose”) is the total effluent rate. For CVVHDF:
 Total effluent rate = replacement fluid rate + dialysate rate + net ultrafiltration rate
 Blood flow rate typically has minimal impact on solute clearance in CRRT and consequently is not generally considered part of CRRT dose. This contrasts with intermittent HD, in which blood flow rate is typically lower than dialysate flow rate and thus has a major impact on solute clearance. In CRRT, blood flow rate is usually much higher than the total effluent rate, so the total effluent rate can be thought of as the dose-limiting element of the prescription.
+
+The goal Kt/V for patients using home HD is >2.1. The most common approach to prescribing home HD in the United States is the low dialysate volume approach. This method aims to maximally saturate the dialysate used by lowering the flow fraction (or the ratio of dialysate flow rate to blood flow rate), allowing for less total dialysate to be used.
+
+![alt](https://www.renalfellow.org/wp-content/uploads/2019/08/H1.png)
+
+![alt](https://www.renalfellow.org/wp-content/uploads/2019/08/H2-1-840x54.png)
