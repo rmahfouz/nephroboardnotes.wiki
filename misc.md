@@ -120,3 +120,11 @@ Aristolochic acid nephropathy is caused by excessive intake of herbs containing 
 UNa levels >75 mEq/L generally indicate an adequate natriuretic response. As a result, increasing the loop diuretic dose further is unlikely to enhance diuresis significantly.
 
 HD rapidly removes methanol and its toxic metabolites, and corrects metabolic acidosis. HD is recommended for patients with confirmed or suspected methanol poisoning if the methanol level is >50 mg/dL, if vital signs are worsening despite supportive care, or in cases with evidence of end-organ damage, including changes in vision. Fomepizole is a first-line therapy for methanol poisoning because it inhibits alcohol dehydrogenase, preventing the formation of toxic metabolites. Fomepizole alone may be adequate to treat less severe cases of methanol poisoning, especially if the methanol level is <50 mg/dL and there is no evidence of end-organ damage or shock.
+
+Star fruit is associated with oxalate nephropathy, especially in patients with pre-existing CKD.
+Ephedra causes hypertension (HTN) and stones.
+Noni juice can cause hyperkalemia.
+
+Gold causes nephrotic syndrome from membranous disease and not minimal change lesions. 
+Platinum compounds cause acute tubular necrosis (ATN) through both apoptosis and necrosis, especially of the proximal tubule, and do not cause interstitial nephritis.
+
