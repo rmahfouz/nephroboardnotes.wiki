@@ -103,3 +103,9 @@ Delayed-release budesonide to reduce proteinuria received accelerated FDA approv
 MGPN pattern of injury on kidney biopsy, with IgG lambda restriction, meets criteria for a diagnosis of monoclonal gammopathy of renal significance (MGRS). Hypocomplementemia can be a feature of monoclonal gammopathy. 
 
 In IgG4 disease, tubulointerstitial nephritis and/or membranous nephropathy is typically seen in the kidney, but obstruction can also occur from the large plasma cell aggregates.
+
+Light chain crystals (stain light blue on H&E and dark blue on Masson's trichrome). Significant crystalline inclusions with tubular damage are also seen. On EM, LC crystals appear needle shaped, rectangular, rod-like, and are electron dense.
+![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8733.png)
+![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8732.png)
+![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8692.png)
+![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8691.png)
