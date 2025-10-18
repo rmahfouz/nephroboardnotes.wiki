@@ -105,14 +105,17 @@ MGPN pattern of injury on kidney biopsy, with IgG lambda restriction, meets crit
 In IgG4 disease, tubulointerstitial nephritis and/or membranous nephropathy is typically seen in the kidney, but obstruction can also occur from the large plasma cell aggregates.
 
 Light chain crystals (stain light blue on H&E and dark blue on Masson's trichrome). Significant crystalline inclusions with tubular damage are also seen. On EM, LC crystals appear needle shaped, rectangular, rod-like, and are electron dense.
+
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8733.png)
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8732.png)
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8692.png)
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8691.png)
 
-Light chain cast nephropathy associated with multiple myeloma is correct. The clinical presentation and histology with fractured, glassy casts with associated interstitial reaction/giant cell formation (engulfing casts) are diagnostic of cast nephropathy. 
+Light chain cast nephropathy associated with multiple myeloma is correct. The clinical presentation and histology with fractured, glassy casts with associated interstitial reaction/giant cell formation (engulfing casts) are diagnostic of cast nephropathy.
+ 
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8745.png)
 
 Renal malacoplakia
+
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8728.png)
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8727.png)
