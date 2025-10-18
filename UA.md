@@ -28,3 +28,64 @@ The cystine-binding drugs tiopronin and d-penicillamine are effective in reducin
 Patients with cystinuria may have predisposing metabolic abnormalities, such as hypercalciuria and hypocitraturia, which increase the risk of other types of stones. Therefore, 24-hour urinary assessment should include testing for these solutes, and recurrent stones should be analyzed to assess stone composition. Appropriate therapy should be instituted as indicated. 
 
 Acetazolamide may be used as an adjunct to oral alkali therapy for urinary alkalinization; however, it has not been shown to be superior to citrate therapy. It also causes metabolic acidosis, which is associated with hypocitraturia and increased risk of calcium phosphate nephrolithiasis. 
+
+<table style="border-collapse: collapse; border: 1px solid rgb(0, 0, 0); width: 50%;" id="yui_3_18_1_1_1760745986627_101">
+        <tbody id="yui_3_18_1_1_1760745986627_100">
+            <tr id="yui_3_18_1_1_1760745986627_99">
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;" width="102" id="yui_3_18_1_1_1760745986627_98"><strong>Parameter</strong></td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;"><strong>Desired value to reduce relative stone risk</strong></td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Ca</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;250 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Ox</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;45 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Uric acid</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;700 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Citrate</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&gt;320 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">pH</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">5.5-7.0</td>
+            </tr>
+            <tr id="yui_3_18_1_1_1760745986627_106">
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">TV</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;" id="yui_3_18_1_1_1760745986627_105">&gt;2 L/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Na</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;200 mEq/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">K</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&gt;50 mEq/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">SO<sub>4</sub></td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;30 mmol/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">P</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;1100 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Mg</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&gt;60 mg/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">Cl</td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;200 mEq/day</td>
+            </tr>
+            <tr>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 25%; padding: 3px;">NH<sub>4</sub></td>
+                <td style="border: 1px solid rgb(0, 0, 0); width: 75%; padding: 3px;">&lt;45 mEq/day</td>
+            </tr>
+        </tbody>
+    </table>
