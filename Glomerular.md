@@ -119,3 +119,9 @@ Renal malacoplakia
 
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8728.png)
 ![alt](https://education.asn-online.org/file.php/1/BRCU%20Practice/8727.png)
+
+Prospective studies support the use of cyclosporine A (often in combination with low-dose prednisone) in the treatment of steroid-resistant FSGS. Although the use of cyclophosphamide, mycophenolate mofetil, and rituximab has been shown to be beneficial as steroid-sparing agents in patients with frequently relapsing/steroid-dependent nephrotic syndrome, these agents have not been as beneficial in the initial induction treatment of steroid-resistant FSGS. The use of continued high-dose prednisone after failing to have any response by 16 weeks would not be advised
+
+Patients with HIVAN rarely have hypertension and have normal serum complement levels. HIV immune complex disease of the kidney (HIVICK), showing either predominant IgA nephropathy or diffusive proliferative glomerulonephritis (DPGN) including a lupus-like pattern, has been described, but hypocomplementemia is not associated with this condition either.
+
+Acute removal of the cryoglobulins with plasmapheresis, reducing their production using B cell–depleting therapy with rituximab or cyclophosphamide, and steroids all have been proven to be effective in severe cases of renal cryoglobulinemia. 
