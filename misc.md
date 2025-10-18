@@ -128,3 +128,4 @@ Noni juice can cause hyperkalemia.
 Gold causes nephrotic syndrome from membranous disease and not minimal change lesions. 
 Platinum compounds cause acute tubular necrosis (ATN) through both apoptosis and necrosis, especially of the proximal tubule, and do not cause interstitial nephritis.
 
+Chronic linezolid therapy is associated with lactic acidosis
