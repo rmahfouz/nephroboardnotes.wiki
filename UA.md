@@ -89,3 +89,7 @@ Acetazolamide may be used as an adjunct to oral alkali therapy for urinary alkal
             </tr>
         </tbody>
     </table>
+
+Citrate level in urine decreases if ingested high acid load (ex. protein).
+High dietary acid intake can lower urine pH and is often seen in uric acid stone formers, Sulfate excretion, is the best marker for dietary acid intake.
+α-Mercaptopropionylglycine improves solubilization of cysteine. A higher urine pH (UpH) will help dissolve the cysteine. Dietary protein restriction may help elevate UpH. 
