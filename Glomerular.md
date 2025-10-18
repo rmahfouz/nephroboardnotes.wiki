@@ -101,3 +101,5 @@ Sparsentan, an oral dual endothelin and angiotensin II receptor antagonist, was 
 Delayed-release budesonide to reduce proteinuria received accelerated FDA approval for the treatment of adults with primary IgAN at risk of rapid disease progression. This study included patients who had eGFR 35–90 mL/min/1.73 m2 and urinary protein excretion >1 g/day and who were already prescribed the maximum tolerated dose of an ACEI or ARB. 
 
 MGPN pattern of injury on kidney biopsy, with IgG lambda restriction, meets criteria for a diagnosis of monoclonal gammopathy of renal significance (MGRS). Hypocomplementemia can be a feature of monoclonal gammopathy. 
+
+In IgG4 disease, tubulointerstitial nephritis and/or membranous nephropathy is typically seen in the kidney, but obstruction can also occur from the large plasma cell aggregates.
