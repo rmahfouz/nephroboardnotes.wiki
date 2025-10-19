@@ -122,4 +122,4 @@ Kurea = D/P x total Volume of PD per day (in L)
 t = 7 
 V = 0.6 x wt
 
- 
+Low-dose deferoxamine test be administered among a patient suspected of having aluminum overload or toxicity.
