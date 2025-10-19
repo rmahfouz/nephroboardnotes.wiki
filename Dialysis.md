@@ -116,3 +116,10 @@ The dialysate flow rate is a dependent variable in home HD; the prescriber deter
 https://www.renalfellow.org/2019/08/30/home-hemodialysis-writing-a-prescription/
 
 A decrease in serum albumin level ≥0.3 g/dL over 2–3 months is likely to indicate Protein energy wasting.
+
+PD adequacy = Kt/V = Goal >1.7/wk.
+Kurea = D/P x total Volume of PD per day (in L)
+t = 7 
+V = 0.6 x wt
+
+ 
