@@ -75,3 +75,4 @@ Mitomycin C causes a thrombotic microangiopathy.
 
 Pentamidine, like amiloride, triamterene, and trimethoprim, is associated with hyperkalemia by blocking the epithelial sodium channel in the principal cell in the cortical collecting duct.
 
+Renal magnesium wasting due to defective transport in the TAL is typically associated with hypercalciuria, whereas defects in the early distal tubule are associated with hypocalciuria and defects in the late distal nephron are associated with normal urinary calcium excretion.
