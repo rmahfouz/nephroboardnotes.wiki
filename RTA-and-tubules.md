@@ -61,7 +61,7 @@ The ammonium loading test is the gold standard to diagnose a distal RTA but is n
 
 it is necessary to distinguish between proximal RTA and distal RTA. In distal RTA, there is impaired acid excretion (defect in H+ secretion) that results in an inability to reduce the urinary pH to <5.5 in the setting of acidemia. In proximal RTA, there is defective bicarbonate reabsorption in the proximal tubule, but distal acidification remains intact. Thus, in the setting of acidemia, urinary pH will be appropriately low in proximal RTA. Infusion of sodium bicarbonate can aid with diagnosis of proximal versus distal RTA. In proximal RTA, infusion of sufficient sodium bicarbonate to raise the serum bicarbonate concentration level to 18–20 mEq/L will result in an increase in urine pH to above 7.5 (as the reabsorptive threshold for bicarbonate is exceeded), whereas urine pH will remain stable in distal RTA. Furthermore, the fractional excretion of bicarbonate will exceed 15%–20% in proximal RTA, whereas remaining <3% for distal RTA. Amphotericin B can cause an acquired distal RTA by increasing membrane permeability in the distal tubule, leading to back-diffusion of secreted H+ ions from the lumen into the distal tubular cell and impairing urinary acidification. 
 
-Topiramate causes predominantly proximal RTA but also Distal RTA.
+Topiramate causes predominantly proximal RTA but also Distal RTA. It inhibits carbonic anhydrase. Increase risk of calcium phosphate stone formation.
 
 Tenofovir causes proximal tubular injury with associated AKI and Fanconi syndrome, as well as a nephrogenic diabetes insipidus.
 
