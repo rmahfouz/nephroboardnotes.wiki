@@ -114,6 +114,9 @@ Increasing the blood flow rate would decrease the time, but small solute clearan
 The dialysate flow rate is a dependent variable in home HD; the prescriber determines the blood flow rate and the flow fraction, and the machine determines the dialysis flow rate to achieve the intended flow fraction. The value is not adjusted by the prescriber independently. 
 
 https://www.renalfellow.org/2019/08/30/home-hemodialysis-writing-a-prescription/
+https://cme.kidney.org/spa/courses/resource/crrt-education-module/mooc/home/default
+https://crrtonline.com/wp-content/uploads/2018/09/UAB-CRRT-Academy-2018-Formulas.pdf
+https://docs.google.com/document/d/1E4YAneiLUY2rnDNoXnAE5XVdPoYlNJDZuLKIK1Et72g/edit?usp=sharing
 
 A decrease in serum albumin level ≥0.3 g/dL over 2–3 months is likely to indicate Protein energy wasting.
 
