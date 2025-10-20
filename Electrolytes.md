@@ -76,3 +76,6 @@ The differential diagnosis of a low serum AG is limited and includes testing err
 Phenylephrine is a nonselective α-agonist that may cause hyperkalemia by blocking the cellular uptake of potassium.
 
 STS can cause HAGMA.
+
+FGF-23:
+1) increases in PTH secretion from the parathyroid gland; 2) decreases in sodium-dependent phosphate reabsorption by the proximal tubule; and 3) decreases in 1-α hydroxylase activity. 
