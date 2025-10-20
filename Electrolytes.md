@@ -72,3 +72,5 @@ sodium polystyrene sulfonate (SPS) aka Kayexalate has serious gastrointestinal c
 A patient presented with weight loss, hypotension, AKI, polyuria, and hyponatremia, which all suggest hypovolemia. The normal physiologic response to hypovolemia includes renal salt avidity (manifested as a spot urine sodium <20 mEq/L) and a concentrated urine. However, this patient’s urine sodium is elevated, a presentation most consistent with renal salt wasting (RSW), a rare, but well-described complication of cisplatin therapy caused by impaired sodium reabsorption in the proximal tubule, leading to hypovolemia and compensatory secretion of antidiuretic hormone (ADH) that can lead to hyponatremia. Restoring euvolemia with IV normal saline is the treatment for RSW. 
 
 The differential diagnosis of a low serum AG is limited and includes testing error, a decrease in negatively charged molecules, such as albumin, or an increase in positively charged molecules, such as calcium, potassium, lithium, or gamma globulins.
+
+Phenylephrine is a nonselective α-agonist that may cause hyperkalemia by blocking the cellular uptake of potassium. 
