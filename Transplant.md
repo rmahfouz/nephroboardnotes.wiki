@@ -51,3 +51,6 @@ Retrograde urethrocystoscopy with evaluation of bladder volume is the best next 
 Differential diagnoses of hematuria and proteinuria posttransplant also include urinary tract infection, kidney stones, recurrence of the original disease, new-onset glomerular disease, and antibody-mediated rejection.
 
 Treatment of IgA nephropathy recurrence depends on histological findings. Patients with crescentic disease are typically treated with a course of corticosteroids, whereas those who have evidence of IgA deposition without evidence of allograft dysfunction may not require a change in regimen. As with IgA nephropathy in the native kidneys, patients with proteinuria and hypertension may benefit from therapy with ACEI or ARB.
+
+Because of the inhibition of enterohepatic circulation with cyclosporine, total mycophenolate mofetil (MMF) exposure is greater with MMF/Tacrolimus. 
+Mycophenolate causes more diarrhea in patients treated with tacrolimus than cyclosporine
