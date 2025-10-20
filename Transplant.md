@@ -54,3 +54,5 @@ Treatment of IgA nephropathy recurrence depends on histological findings. Patien
 
 Because of the inhibition of enterohepatic circulation with cyclosporine, total mycophenolate mofetil (MMF) exposure is greater with MMF/Tacrolimus. 
 Mycophenolate causes more diarrhea in patients treated with tacrolimus than cyclosporine
+
+Alemtuzumab has been used successfully with rapid steroid withdrawal in renal transplant recipients. In low-risk patients, this drug is superior to basiliximab, fewer rejection reactions are seen early, and graft and patient survival is excellent. Alemtuzumab causes more first dose reactions than basiliximab. It has not been shown to be superior to thymoglobulin for high-risk patients, and the relative frequency of post-transplant lymphoproliferative disease (PTLD) after both agents seems to be similar.
