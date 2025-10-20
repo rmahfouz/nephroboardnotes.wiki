@@ -73,4 +73,6 @@ A patient presented with weight loss, hypotension, AKI, polyuria, and hyponatrem
 
 The differential diagnosis of a low serum AG is limited and includes testing error, a decrease in negatively charged molecules, such as albumin, or an increase in positively charged molecules, such as calcium, potassium, lithium, or gamma globulins.
 
-Phenylephrine is a nonselective α-agonist that may cause hyperkalemia by blocking the cellular uptake of potassium. 
+Phenylephrine is a nonselective α-agonist that may cause hyperkalemia by blocking the cellular uptake of potassium.
+
+STS can cause HAGMA.
