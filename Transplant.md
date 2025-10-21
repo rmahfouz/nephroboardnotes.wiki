@@ -61,3 +61,5 @@ Alemtuzumab has been used successfully with rapid steroid withdrawal in renal tr
 Cyclosporin is known to have less diabetes association. It has more hirsutism, while tacrolimus has alopecia. The hypertension may be higher in cyclosporin, but both medications are implicated in this finding. The differences between nephrotoxicity are similar.
 
 St. John's Wort enhancing the metabolism of tacrolimus and increasing its secretion. Grapefruit extracts do the opposite and inhibit the metabolism of calcineurin inhibitors, raising the drug levels.
+
+belatacept led to superior graft and patient survival rates at 7 years after transplant, as well as improved eGFR compared with a cyclosporine-based regimen. Furthermore, rates of serious infections or cancer were similar to the cyclosporine-based regimen. In a prior trial in patients receiving belatacept after transplant with extended criteria donors, patient and graft outcomes were equivalent to those with cyclosporine. Finally, the development of donor- specific antibodies occurs at a similar frequency as patients receiving cyclosporine.
