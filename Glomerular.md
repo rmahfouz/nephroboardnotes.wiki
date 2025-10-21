@@ -129,3 +129,6 @@ Acute removal of the cryoglobulins with plasmapheresis, reducing their productio
 
 PR3 -> C-ANCA granulomatosis polyangiitis (GPA)
 MPO -> P-ANCA 
+
+----------------------------------------------------------------------
+Cyclophosphamide, mycophenolate mofetil, and rituximab are likely to be ineffective for steroid-resistant patients with primary FSGS. Thus, a calcineurin inhibitor would be the next treatment of choice.
