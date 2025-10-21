@@ -56,3 +56,8 @@ Because of the inhibition of enterohepatic circulation with cyclosporine, total 
 Mycophenolate causes more diarrhea in patients treated with tacrolimus than cyclosporine
 
 Alemtuzumab has been used successfully with rapid steroid withdrawal in renal transplant recipients. In low-risk patients, this drug is superior to basiliximab, fewer rejection reactions are seen early, and graft and patient survival is excellent. Alemtuzumab causes more first dose reactions than basiliximab. It has not been shown to be superior to thymoglobulin for high-risk patients, and the relative frequency of post-transplant lymphoproliferative disease (PTLD) after both agents seems to be similar.
+
+---------------------
+Cyclosporin is known to have less diabetes association. It has more hirsutism, while tacrolimus has alopecia. The hypertension may be higher in cyclosporin, but both medications are implicated in this finding. The differences between nephrotoxicity are similar.
+
+St. John's Wort enhancing the metabolism of tacrolimus and increasing its secretion. Grapefruit extracts do the opposite and inhibit the metabolism of calcineurin inhibitors, raising the drug levels.
